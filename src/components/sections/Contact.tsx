@@ -10,14 +10,17 @@ import {
   MapPin,
   ExternalLink,
   ExternalLinkIcon,
+  MessageCircle,
 } from "lucide-react";
 import { useState } from "react";
 import { Link } from "@/i18n/routing";
 import Image from "next/image";
 import { CursorTrigger } from "../animate-ui/primitives/animate/cursor";
+import { useBrand } from "../brand-provider";
 
 export function Contact() {
   const t = useTranslations("common");
+  const { brand } = useBrand();
   const [copied, setCopied] = useState(false);
   const email = "ogaten27@gmail.com";
   const whatsapp = "+91 7899359479";
@@ -34,7 +37,7 @@ export function Contact() {
       className="py-24 px-6 lg:px-12 bg-background relative overflow-hidden"
     >
       {/* Background Pattern */}
-      <div className="absolute inset-0 -z-10 bg-[radial-gradient(#00C4CC15_1px,transparent_1px)] bg-size-[40px_40px] opacity-20" />
+      <div className="absolute inset-0 -z-10 bg-[radial-gradient(color-mix(in_srgb,var(--primary)_8%,transparent)_1px,transparent_1px)] bg-size-[40px_40px] opacity-20" />
 
       <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-8">
@@ -99,14 +102,18 @@ export function Contact() {
               rel="noopener noreferrer"
               className="flex items-center gap-4 group"
             >
-              <div className="items-center justify-center group-hover:scale-110 transition-transform">
-                <Image
-                  src="/whatsapp-cloud.png"
-                  alt="whatsapp"
-                  className="w-16 h-16"
-                  width={36}
-                  height={36}
-                />
+              <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                {brand === "legacy" ? (
+                  <Image
+                    src="/whatsapp-cloud.png"
+                    alt="whatsapp"
+                    className="w-12 h-12"
+                    width={48}
+                    height={48}
+                  />
+                ) : (
+                  <MessageCircle className="w-8 h-8" />
+                )}
               </div>
               <div>
                 <p className="text-sm text-muted-foreground uppercase font-bold tracking-wider">

@@ -2,11 +2,25 @@
 
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Github, Linkedin, Youtube, Instagram, ArrowRight } from "lucide-react";
+import {
+  Github,
+  Linkedin,
+  Youtube,
+  Instagram,
+  ArrowRight,
+  Monitor,
+  GraduationCap,
+  Flame,
+  Rocket,
+  Star,
+  Sparkles,
+} from "lucide-react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { CursorFollow } from "../animate-ui/components/animate/cursor";
+import { useBrand, BRAND_AVATARS } from "../brand-provider";
 import {
   Tooltip,
   TooltipContent,
@@ -15,8 +29,53 @@ import {
 } from "@/components/animate-ui/components/animate/tooltip";
 import { CursorTrigger } from "../animate-ui/primitives/animate/cursor";
 
+const roles = [
+  {
+    key: "item.webDeveloper",
+    icon: Monitor,
+    emoji: "🖥️",
+    className:
+      "px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold border border-primary/20",
+  },
+  {
+    key: "item.computerScienceEngineer",
+    icon: GraduationCap,
+    emoji: "🏫",
+    className:
+      "px-4 py-1.5 rounded-full bg-secondary text-secondary-foreground text-sm font-semibold border border-border",
+  },
+];
+
+const features = [
+  { key: "feature.keepLearning", icon: Flame, emoji: "❤️‍🔥" },
+  { key: "feature.willingToContribute", icon: Rocket, emoji: "🚀" },
+  { key: "feature.amazedBySeniors", icon: Star, emoji: "🤩" },
+  { key: "feature.mvcFan", icon: Sparkles, emoji: "✨" },
+];
+
+function AvatarGlare({ active, reverse }: { active: boolean; reverse?: boolean }) {
+  return (
+    <motion.div
+      className={cn(
+        "absolute -inset-full bg-gradient-to-tr from-transparent via-white/30 to-transparent pointer-events-none",
+        reverse && "scale-x-[-1]",
+      )}
+      initial={false}
+      animate={{
+        x: active ? "100%" : "-100%",
+        y: active ? "-100%" : "100%",
+        opacity: active ? 1 : 0,
+      }}
+      transition={{ duration: 0.7, ease: "easeInOut" }}
+    />
+  );
+}
+
 export function Hero() {
   const t = useTranslations("common");
+  const { brand } = useBrand();
+  const [isHovered, setIsHovered] = useState(false);
+  const isPremium = brand === "default";
 
   const socialLinks = [
     {
@@ -43,13 +102,6 @@ export function Hero() {
       url: "https://www.instagram.com/obaid_qatan",
       color: "hover:text-[#e4405f]",
     },
-  ];
-
-  const features = [
-    t("feature.keepLearning"),
-    t("feature.willingToContribute"),
-    t("feature.amazedBySeniors"),
-    t("feature.mvcFan"),
   ];
 
   return (
@@ -99,12 +151,23 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="flex flex-wrap gap-4"
           >
-            <span className="px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold border border-primary/20">
-              {t("item.webDeveloper").replace("-", "").trim()}
-            </span>
-            <span className="px-4 py-1.5 rounded-full bg-secondary text-secondary-foreground text-sm font-semibold border border-border">
-              {t("item.computerScienceEngineer").replace("-", "").trim()}
-            </span>
+            {roles.map((role) => {
+              const base = t(role.key)
+                .replace("-", "")
+                .replace("⚉", "")
+                .trim();
+              const label = isPremium
+                ? base.replace(role.emoji, "").trim()
+                : base;
+              const Icon = role.icon;
+
+              return (
+                <span key={role.key} className={role.className}>
+                  {isPremium && <Icon className="inline w-4 h-4 me-2" />}
+                  {label}
+                </span>
+              );
+            })}
           </motion.div>
 
           <motion.div
@@ -114,15 +177,28 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="space-y-4 max-w-xl"
           >
-            {features.map((feature, index) => (
-              <p
-                key={index}
-                className="text-lg text-muted-foreground flex items-center gap-3"
-              >
-                <span className="w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
-                {feature.replace("⚉", "").trim()}
-              </p>
-            ))}
+            {features.map((feature) => {
+              const base = t(feature.key)
+                .replace("-", "")
+                .replace("⚉", "")
+                .trim();
+              const label = isPremium
+                ? base.replace(feature.emoji, "").trim()
+                : base;
+              const Icon = feature.icon;
+
+              return (
+                <p
+                  key={feature.key}
+                  className="text-lg text-muted-foreground flex items-center gap-3"
+                >
+                  {isPremium && (
+                    <Icon className="w-5 h-5 text-primary shrink-0" />
+                  )}
+                  {label}
+                </p>
+              );
+            })}
           </motion.div>
 
           <motion.div
@@ -180,16 +256,58 @@ export function Hero() {
           viewport={{ once: true }}
           transition={{ duration: 0.6, type: "spring", bounce: 0.4 }}
           className="relative group"
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
         >
           <div className="absolute -inset-4 bg-primary/20 rounded-full blur-2xl group-hover:bg-primary/30 transition-colors" />
-          <div className="relative w-64 h-64 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-card shadow-2xl">
-            <Image
-              src="https://avatars.githubusercontent.com/u/75757127?v=4"
-              alt="Obaid Qatan"
-              fill
-              priority
-              className="object-cover transition-transform duration-700 group-hover:scale-110"
-            />
+
+          {/* Glass-effect avatar wrapper with vertical coin-flip */}
+          <div className="[perspective:1000px]">
+            <motion.div
+              className="relative w-64 h-64 lg:w-96 lg:h-96 [transform-style:preserve-3d]"
+              animate={{ rotateY: brand === "default" ? 0 : 180 }}
+              transition={{ duration: 0.6, ease: "easeInOut" }}
+            >
+              {/* Front wrapper — Premium */}
+              <div
+                className={cn(
+                  "absolute inset-0 rounded-full overflow-hidden shadow-2xl",
+                  "border border-white/30 ring-1 ring-white/20",
+                  "backdrop-blur-sm bg-card/20",
+                  "[backface-visibility:hidden]",
+                )}
+              >
+                <Image
+                  src={BRAND_AVATARS.default}
+                  alt="Obaid Qatan"
+                  fill
+                  priority
+                  suppressHydrationWarning
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                <AvatarGlare active={isHovered} />
+              </div>
+
+              {/* Back wrapper — Legacy */}
+              <div
+                className={cn(
+                  "absolute inset-0 rounded-full overflow-hidden shadow-2xl",
+                  "border border-white/30 ring-1 ring-white/20",
+                  "backdrop-blur-sm bg-card/20",
+                  "[backface-visibility:hidden] [transform:rotateY(180deg)]",
+                )}
+              >
+                <Image
+                  src={BRAND_AVATARS.legacy}
+                  alt="Obaid Qatan"
+                  fill
+                  priority
+                  suppressHydrationWarning
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                <AvatarGlare active={isHovered} reverse />
+              </div>
+            </motion.div>
           </div>
         </motion.div>
       </div>

@@ -16,8 +16,8 @@ const SupportAndMaintenance = async ({
 }) => {
   const { locale } = await params;
   return (
-    <section className="bg-[#03101c] p-4">
-      <div className="flex items-center text-white gap-2 max-w-[900px] mx-auto px-[20px]">
+    <section className="bg-background p-4">
+      <div className="flex items-center text-foreground gap-2 max-w-[900px] mx-auto px-[20px]">
         <LanguageSelector className="text-inherit" nativeCursor />
         <span>|</span>
         <span className="uppercase">{locale}</span>

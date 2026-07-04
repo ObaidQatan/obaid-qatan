@@ -41,7 +41,7 @@ export function Skills() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.3, delay: index * 0.05 }}
-                  className="group relative flex flex-col items-center justify-center p-6 rounded-2xl border border-border bg-card hover:border-primary/50 transition-all hover:shadow-[0_0_20px_rgba(0,196,204,0.15)]"
+                  className="group relative flex flex-col items-center justify-center p-6 rounded-2xl border border-border bg-card hover:border-primary/50 transition-all hover:shadow-[0_0_20px_color-mix(in_srgb,var(--primary)_15%,transparent)]"
                 >
                   <div className="relative w-12 h-12 mb-4 grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-110">
                     <Image

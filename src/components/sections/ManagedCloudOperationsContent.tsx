@@ -1,5 +1,4 @@
-import ReactMarkdown from "react-markdown";
-import remarkGfm from "remark-gfm";
+import { BrandMarkdown } from "./BrandMarkdown";
 
 const content: Record<"en" | "ar" | "id", string> = {
   en: `
@@ -269,9 +268,7 @@ export default async function ManagedCloudOperationsContent({
 }) {
   return (
     <article className="markdown-content">
-      <ReactMarkdown remarkPlugins={[remarkGfm]}>
-        {content[locale]}
-      </ReactMarkdown>
+      <BrandMarkdown content={content[locale]} />
     </article>
   );
 }

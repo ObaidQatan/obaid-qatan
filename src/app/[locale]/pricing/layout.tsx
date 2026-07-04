@@ -4,6 +4,7 @@ import { JSONLD } from "@/components/layout/JSONLD";
 import "@/styles/markdown.css";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
+import { BrandProvider } from "@/components/brand-provider";
 
 export default async function PricingLayout({
   children,
@@ -30,7 +31,7 @@ export default async function PricingLayout({
       <body className="antialiased min-h-screen bg-background font-sans">
         <JSONLD />
         <NextIntlClientProvider messages={messages}>
-          {children}
+          <BrandProvider>{children}</BrandProvider>
         </NextIntlClientProvider>
       </body>
     </html>

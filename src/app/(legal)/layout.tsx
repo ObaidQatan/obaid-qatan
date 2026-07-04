@@ -1,5 +1,6 @@
 import { JSONLD } from "@/components/layout/JSONLD";
 import "@/styles/markdown.css";
+import { BrandProvider } from "@/components/brand-provider";
 
 export default async function LegalLayout({
   children,
@@ -10,7 +11,7 @@ export default async function LegalLayout({
     <html lang="en" dir="ltr" suppressHydrationWarning>
       <body className="antialiased min-h-screen bg-background font-sans">
         <JSONLD />
-        {children}
+        <BrandProvider>{children}</BrandProvider>
       </body>
     </html>
   );

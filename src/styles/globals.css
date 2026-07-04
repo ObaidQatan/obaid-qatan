@@ -36,7 +36,54 @@
   --radius-sm: calc(var(--radius) - 4px);
 }
 
+/* Default brand: lightning orange + coal luxurious black */
 :root {
+  --background: #faf7f4;
+  --foreground: #0c0a08;
+  --card: #ffffff;
+  --card-foreground: #0c0a08;
+  --popover: #ffffff;
+  --popover-foreground: #0c0a08;
+  --primary: #ff7700;
+  --primary-foreground: #ffffff;
+  --secondary: #f5efe9;
+  --secondary-foreground: #0c0a08;
+  --muted: #f5efe9;
+  --muted-foreground: #7a6b5d;
+  --accent: #ff77001a;
+  --accent-foreground: #ff7700;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #e8e0d8;
+  --input: #e8e0d8;
+  --ring: #ff7700;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: #0c0a08;
+  --foreground: #f5f0eb;
+  --card: #141210;
+  --card-foreground: #f5f0eb;
+  --popover: #0c0a08;
+  --popover-foreground: #f5f0eb;
+  --primary: #ff7700;
+  --primary-foreground: #0c0a08;
+  --secondary: #1e1a16;
+  --secondary-foreground: #f5f0eb;
+  --muted: #1e1a16;
+  --muted-foreground: #b89f88;
+  --accent: #ff77001a;
+  --accent-foreground: #ff7700;
+  --destructive: #7f1d1d;
+  --destructive-foreground: #ffffff;
+  --border: #2a2420;
+  --input: #2a2420;
+  --ring: #ff7700;
+}
+
+/* Legacy brand: cyan + bluish black */
+:root[data-brand="legacy"] {
   --background: #ffffff;
   --foreground: #0d0f1a;
   --card: #ffffff;
@@ -56,10 +103,9 @@
   --border: #e4e4e7;
   --input: #e4e4e7;
   --ring: #00c4cc;
-  --radius: 0.75rem;
 }
 
-.dark {
+.dark[data-brand="legacy"] {
   --background: #0d0f1a;
   --foreground: #ffffff;
   --card: #161926;
@@ -83,7 +129,13 @@
 
 @layer base {
   * {
-    @apply border-border outline-ring/50 transition-colors duration-200;
+    @apply border-border outline-ring/50;
+    transition: color 0.3s ease-in-out,
+                background-color 0.3s ease-in-out,
+                border-color 0.3s ease-in-out,
+                outline-color 0.3s ease-in-out,
+                fill 0.3s ease-in-out,
+                stroke 0.3s ease-in-out;
   }
   body {
     @apply bg-background text-foreground;

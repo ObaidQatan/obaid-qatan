@@ -81,5 +81,7 @@
   "resume": "Resume",
   "mostaql": "Mostaql",
   "upwork": "Upwork",
-  "externalLinks": "External Links"
+  "externalLinks": "External Links",
+  "premiumMode": "Premium mode",
+  "legacyMode": "Legacy mode"
 }
