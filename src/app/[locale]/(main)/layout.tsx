@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Cairo, Outfit, Inter } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
-import { ThemeProvider } from "@/components/theme-provider";
+import { BrandProvider } from "@/components/brand-provider";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { PageWrapper } from "@/components/layout/PageWrapper";
@@ -71,14 +71,9 @@ export default async function MainLayout({
       >
         <JSONLD />
         <NextIntlClientProvider messages={messages}>
-          <ThemeProvider
-            attribute="class"
-            defaultTheme="dark"
-            enableSystem
-            // disableTransitionOnChange
-          >
+          <BrandProvider>
             <PageWrapper>{children}</PageWrapper>
-          </ThemeProvider>
+          </BrandProvider>
         </NextIntlClientProvider>
       </body>
     </html>

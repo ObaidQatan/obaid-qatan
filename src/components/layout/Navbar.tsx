@@ -1,6 +1,16 @@
 "use client";
 
-import { MenuIcon, Moon, Sun, XIcon } from "lucide-react";
+import {
+  MenuIcon,
+  Moon,
+  Sun,
+  XIcon,
+  Zap,
+  Droplets,
+  Globe,
+  Briefcase,
+  FileText,
+} from "lucide-react";
 import { useTheme } from "next-themes";
 import { Button } from "@/components/ui/button";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -15,22 +25,26 @@ import {
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { CursorTrigger } from "../animate-ui/primitives/animate/cursor";
+import { useBrand, BRAND_AVATARS } from "../brand-provider";
 
 const externalLinks = [
   {
     url: "https://mostaql.com/u/Obaid_Qatan",
     label: "mostaql",
     iconSrc: "/mostaql.png",
+    icon: Globe,
   },
   {
     url: "https://www.upwork.com/freelancers/~01362e9dd3e6b6812b",
     label: "upwork",
     iconSrc: "/upwork.ico",
+    icon: Briefcase,
   },
   {
     url: "https://drive.google.com/file/d/1AP0fKLf4WFzBYL3SImvMLnrbZXQfLMcP/view",
     label: "resume",
     iconSrc: "/pdf.png",
+    icon: FileText,
   },
 ];
 
@@ -42,11 +56,32 @@ export function Navbar({
   sidebarOpen: boolean;
 }) {
   const { setTheme, theme } = useTheme();
+  const { brand, setBrand } = useBrand();
   const t = useTranslations("common");
   const locale = useLocale();
 
   return (
-    <header className="fixed top-0 left-0 right-0 h-16 z-40 flex items-center justify-end px-6 pointer-events-none">
+    <header className="fixed top-0 left-0 right-0 h-16 z-40 flex items-center justify-end px-6 pointer-events-none gap-4">
+      {/* Brand Mode Toggle */}
+      <div className="pointer-events-auto hidden md:flex items-center bg-card/80 backdrop-blur-sm border rounded-full px-1 py-1">
+        <Button
+          variant="ghost"
+          size="sm"
+          aria-label="toggle-brand"
+          className="rounded-full gap-2 px-3"
+          onClick={() => setBrand(brand === "default" ? "legacy" : "default")}
+        >
+          {brand === "default" ? (
+            <Droplets className="h-4 w-4 text-primary" />
+          ) : (
+            <Zap className="h-4 w-4 text-primary" />
+          )}
+          <span className="text-sm font-medium">
+            {brand === "default" ? t("legacyMode") : t("premiumMode")}
+          </span>
+        </Button>
+      </div>
+
       <div className="flex items-center gap-4 pointer-events-auto bg-card/80 backdrop-blur-sm border p-1 rounded-full px-2">
         {/* Sidebar Toggle */}
         <Button
@@ -91,7 +126,11 @@ export function Navbar({
             <DropdownMenuTrigger>
               {/* Avatar */}
               <Avatar className="h-10 w-10 border-2 border-primary cursor-pointer hover:scale-110 transition-transform">
-                <AvatarImage src="/avatar.jpg" alt="Obaid Qatan" />
+                <AvatarImage
+                  src={BRAND_AVATARS[brand]}
+                  alt="Obaid Qatan"
+                  suppressHydrationWarning
+                />
                 <AvatarFallback className="bg-primary text-primary-foreground font-bold">
                   OQ
                 </AvatarFallback>
@@ -113,12 +152,16 @@ export function Navbar({
                     aria-label={t(link.label)}
                     className="flex items-center gap-2"
                   >
-                    <Image
-                      src={link.iconSrc}
-                      alt={t(link.label)}
-                      width={24}
-                      height={24}
-                    />
+                    {brand === "legacy" ? (
+                      <Image
+                        src={link.iconSrc}
+                        alt={t(link.label)}
+                        width={24}
+                        height={24}
+                      />
+                    ) : (
+                      <link.icon className="h-5 w-5 text-primary" />
+                    )}
                     {t(link.label)}
                   </a>
                 </CursorTrigger>

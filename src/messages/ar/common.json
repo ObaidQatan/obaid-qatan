@@ -81,5 +81,7 @@
   "resume": "السيرة ذاتية",
   "mostaql": "منصة مستقل",
   "upwork": "منصة Upwork",
-  "externalLinks": "روابط خارجية"
+  "externalLinks": "روابط خارجية",
+  "premiumMode": "الوضع المميز",
+  "legacyMode": "الوضع الكلاسيكي"
 }

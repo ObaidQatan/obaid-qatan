@@ -10,7 +10,7 @@ export async function generateMetadata() {
 
 const PrivacyPolicy = () => {
   return (
-    <section dir="ltr" className="bg-[#03101c] p-4">
+    <section dir="ltr" className="bg-background p-4">
       <PrivacyPolicyContent />
     </section>
   );

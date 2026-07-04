@@ -8,7 +8,7 @@ export async function generateMetadata() {
 
 const SupportAndMaintenance = () => {
   return (
-    <section className="bg-[#03101c] p-4">
+    <section className="bg-background p-4">
       <SupportAndMaintenanceContent locale="en" />
     </section>
   );
