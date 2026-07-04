@@ -53,11 +53,17 @@ const features = [
   { key: "feature.mvcFan", icon: Sparkles, emoji: "✨" },
 ];
 
-function AvatarGlare({ active, reverse }: { active: boolean; reverse?: boolean }) {
+function AvatarGlare({
+  active,
+  reverse,
+}: {
+  active: boolean;
+  reverse?: boolean;
+}) {
   return (
     <motion.div
       className={cn(
-        "absolute -inset-full bg-gradient-to-tr from-transparent via-white/30 to-transparent pointer-events-none",
+        "absolute -inset-full bg-gradient-to-tr from-transparent via-white/50 to-transparent pointer-events-none",
         reverse && "scale-x-[-1]",
       )}
       initial={false}
@@ -66,7 +72,7 @@ function AvatarGlare({ active, reverse }: { active: boolean; reverse?: boolean }
         y: active ? "-100%" : "100%",
         opacity: active ? 1 : 0,
       }}
-      transition={{ duration: 0.7, ease: "easeInOut" }}
+      transition={{ duration: 1, ease: "easeInOut" }}
     />
   );
 }
@@ -152,10 +158,7 @@ export function Hero() {
             className="flex flex-wrap gap-4"
           >
             {roles.map((role) => {
-              const base = t(role.key)
-                .replace("-", "")
-                .replace("⚉", "")
-                .trim();
+              const base = t(role.key).replace("-", "").replace("⚉", "").trim();
               const label = isPremium
                 ? base.replace(role.emoji, "").trim()
                 : base;
