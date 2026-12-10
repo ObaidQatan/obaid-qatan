@@ -6,7 +6,7 @@ This file contains project-specific context for AI coding agents working on the 
 
 ## Project Overview
 
-`obaid-qatan` is a multilingual (English, Arabic, Indonesian) portfolio website. It presents a landing page with sections for hero, skills, experience, projects, and contact, plus separate Markdown-rendered pages for service pricing (Managed Cloud Operations, Support & Maintenance) and legal content (Privacy Policy, Terms and Conditions).
+`obaid-qatan` is a multilingual (English, Arabic, Indonesian) portfolio website positioned around technical leadership and engineering delivery. It presents a landing page with sections for hero, services, skills, experience, projects, and contact, plus dedicated service pages for seven services — Managed Cloud Operations, Support & Maintenance, Fractional CTO, AI Code Rescue, AI Development Supervision, Technical Co-founder, and Legacy Software Modernization — and legal content (Privacy Policy, Terms and Conditions). The primary conversion CTA across the site is a WhatsApp-based "Book a Free 30-Minute Meeting" flow (no external booking service).
 
 - **Framework:** Next.js 16.1.1 with the App Router.
 - **UI Library:** React 19.2.3, TypeScript 5.
@@ -63,7 +63,9 @@ This file contains project-specific context for AI coding agents working on the 
 │   │   ├── not-found.tsx       # 404 page
 │   │   ├── [locale]/           # Localized routes
 │   │   │   ├── (main)/         # Main portfolio layout + landing page
-│   │   │   ├── pricing/        # Pricing pages (mco, sam)
+│   │   │   ├── pricing/        # Service pages (mco, sam, fractional-cto,
+│   │   │   │                   # ai-development-supervision, ai-code-rescue,
+│   │   │   │                   # technical-co-founder, legacy-software-modernization)
 │   │   │   └── (legal)/        # Privacy policy & terms and conditions
 │   │   ├── pricing/            # Non-localized fallback pricing routes
 │   │   └── (legal)/            # Non-localized fallback legal routes
@@ -71,7 +73,8 @@ This file contains project-specific context for AI coding agents working on the 
 │   │   ├── animate-ui/         # Custom cursor & tooltip primitives from animate-ui registry
 │   │   ├── common/             # Shared components (language selector)
 │   │   ├── layout/             # Layout pieces (Navbar, Sidebar, PageWrapper, JSONLD, etc.)
-│   │   ├── sections/           # Landing-page sections and Markdown content blocks
+│   │   ├── sections/           # Landing-page sections (Hero, Services, Skills, Experience, Projects, Contact) and Markdown content blocks
+│   │   ├── services/           # Service-page templates (RetainerPage, ProjectPage, PartnershipPage) + ServiceCta
 │   │   ├── brand-provider.tsx  # brand-mode state + next-themes wrapper
 │   │   ├── theme-provider.tsx  # next-themes wrapper (kept for compatibility)
 │   │   └── ui/                 # shadcn/ui components (button, avatar, badge, dialog, etc.)
@@ -82,6 +85,7 @@ This file contains project-specific context for AI coding agents working on the 
 │   │   ├── utils.ts            # `cn()` class-name helper
 │   │   ├── get-strict-context.tsx
 │   │   └── data/               # Static data (profile, portfolio)
+│   │       └── services/       # Per-service tri-lingual content objects + shared CTA copy + WhatsApp/email contact helpers
 │   ├── messages/               # Translation files per locale
 │   │   ├── en/                 # English messages
 │   │   ├── ar/                 # Arabic messages
@@ -136,7 +140,7 @@ Each locale folder under `src/messages/` contains:
 - The `next-intl` plugin is configured in `next.config.mjs` pointing to `src/i18n/request.ts`.
 - Navigation helpers (`Link`, `useRouter`, `usePathname`) are exported from `src/i18n/routing.ts`. Prefer these over the raw Next.js navigation imports.
 - The middleware export lives in `src/proxy.ts`, but there is **no `src/middleware.ts`** file. Next.js does not automatically pick up `proxy.ts` as middleware, so locale redirects/redirections are not currently active at the middleware layer.
-- Pricing and legal page content is hardcoded inside components (tri-lingual Markdown strings for pricing; English-only Markdown for legal pages). These are **not** sourced from `messages/*.json`.
+- mco/sam page content is hardcoded inside their section components as tri-lingual Markdown strings; the five newer service pages (Fractional CTO, AI Code Rescue, AI Development Supervision, Technical Co-founder, Legacy Software Modernization) instead use structured tri-lingual content objects in `src/lib/data/services/*.ts` rendered by the template components in `src/components/services/`. Legal page content is hardcoded English-only Markdown. None of these are sourced from `messages/*.json`.
 
 ---
 
@@ -218,8 +222,9 @@ The project uses a custom global cursor provided by the `animate-ui` registry co
 
 ## Static Data
 
-- `src/lib/data/profile.ts` — favourite skills, other skills, field of interest, work experience timeline.
+- `src/lib/data/profile.ts` — skills grouped into categories (`skillCategories`), field of interest (no proficiency levels), work experience timeline.
 - `src/lib/data/portfolio.ts` — portfolio items with external Upwork-hosted image URLs.
+- `src/lib/data/services/` — one content file per new service (`fractionalCto.ts`, `aiDevelopmentSupervision.ts`, `aiCodeRescue.ts`, `technicalCoFounder.ts`, `legacyModernization.ts`), each exporting a `L10n<T>` (en/ar/id) content object typed against the template interfaces in `types.ts`; `sharedCtaCopy.ts` holds the meeting small-print and post-payment steps shared by all five services; `contact.ts` holds the WhatsApp number/email and builds prefilled `wa.me` links.
 
 ---
 
@@ -254,11 +259,13 @@ When adding a new external image source, update `next.config.mjs` under `images.
 2. **Duplicate route trees.** Pricing and legal pages exist both under `/[locale]/` and at the root (`/pricing/*`, `/(legal)/*`). The root versions are English-only fallbacks.
 3. **`components.json` CSS path mismatch.** It points to `src/app/globals.css`, but the real file is `src/styles/globals.css`. Keep this in mind when using `npx shadcn add`.
 4. **Legal pages are English-only** even when accessed under `/ar/` or `/id/`.
-5. **Pricing content is hardcoded** inside section components as tri-lingual Markdown strings, not in JSON translation files.
+5. **mco/sam content is hardcoded** inside their section components as tri-lingual Markdown strings; the five newer service pages use structured content objects in `src/lib/data/services/` instead (see i18n notes).
 6. **`react-photo-view` CSS** is imported globally inside `Projects.tsx`.
 7. **Brand toggle is rendered as a separate rounded pill beside the main `Navbar` pill.** Pricing and legal pages respect the persisted brand but do not expose the toggle themselves.
 7. **`PointerEffectGuard`** is used to reset `body.style.pointerEvents` after Radix dialog/dropdown effects.
 8. **`.backup_legacy/`** contains an older version of the site and is excluded from TypeScript compilation in `tsconfig.json`.
+9. **No booking integration exists.** The "Book a Free 30-Minute Meeting" CTA is a prefilled WhatsApp link (`wa.me/917899359479`) built in `src/lib/data/services/contact.ts`, with a `mailto:` fallback. Never invent a booking URL.
+10. **Sidebar service links open in a new tab** (`target="_blank"`, site-owner decision) and use the localized `Link` from `@/i18n/routing`, which auto-prefixes the active locale.
 
 ---
 
