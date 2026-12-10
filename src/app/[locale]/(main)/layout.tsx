@@ -33,7 +33,8 @@ export async function generateMetadata({
 
   return {
     title: "Obaid Qatan",
-    description: "Portfolio of Obaid Qatan - Senior Full-stack Developer",
+    description:
+      "Portfolio of Obaid Qatan - experienced technical leader and full-stack engineer who builds software, leads engineering, and owns delivery.",
     icons: {
       icon: "/favicon.ico",
     },

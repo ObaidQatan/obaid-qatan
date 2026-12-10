@@ -4,10 +4,10 @@ export function JSONLD() {
     "@type": "Person",
     name: "Obaid Qatan",
     url: "https://obaid.saas-tech.net",
-    jobTitle: "Senior Full-stack Engineer",
+    jobTitle: "Technical Leader & Full-stack Engineer",
     alumniOf: "MS Ramaiah Institute of Technology",
     description:
-      "Senior Full-stack Engineer and Team Lead specializing in React, Next.js, and Node.js.",
+      "Experienced technical leader and full-stack engineer who builds software, leads engineering, and owns delivery.",
     sameAs: [
       "https://github.com/ObaidQatan",
       "https://www.linkedin.com/in/obaid-qatan-7699bb185/",
