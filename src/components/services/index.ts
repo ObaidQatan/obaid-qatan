@@ -1,6 +1,7 @@
 export { ServiceCta } from "./ServiceCta";
 export { RetainerPage } from "./RetainerPage";
 export { ProjectPage } from "./ProjectPage";
+export { PartnershipPage } from "./PartnershipPage";
 export type {
   L10n,
   ServiceTier,
