@@ -10,6 +10,13 @@
   "present": "الوقت الحالي",
   "favouriteTools": "أدوات مفضلة",
   "otherTools": "أدوات أخرى",
+  "skillCat": {
+    "frontend": "واجهات المستخدم",
+    "backend": "الواجهات الخلفية",
+    "databases": "قواعد البيانات",
+    "infrastructure": "البنية التحتية و DevOps",
+    "mobileDesktop": "تطبيقات الجوال وسطح المكتب"
+  },
   "personalInformationContent": {
     "name": "الاسم",
     "email": "البريد الالكتروني",

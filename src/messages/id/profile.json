@@ -10,6 +10,13 @@
   "present": "Sekarang",
   "favouriteTools": "Alat Favorit",
   "otherTools": "Alat Lainnya",
+  "skillCat": {
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "databases": "Basis Data",
+    "infrastructure": "Infrastruktur & DevOps",
+    "mobileDesktop": "Seluler & Desktop"
+  },
   "personalInformationContent": {
     "name": "Nama",
     "email": "Email",

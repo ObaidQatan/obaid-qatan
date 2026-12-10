@@ -10,6 +10,13 @@
   "present": "Present",
   "favouriteTools": "Favourite Tools",
   "otherTools": "Other Tools",
+  "skillCat": {
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "databases": "Databases",
+    "infrastructure": "Infrastructure & DevOps",
+    "mobileDesktop": "Mobile & Desktop"
+  },
   "personalInformationContent": {
     "name": "Name",
     "email": "Email",
