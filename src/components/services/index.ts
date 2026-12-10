@@ -1,4 +1,5 @@
 export { ServiceCta } from "./ServiceCta";
+export { RetainerPage } from "./RetainerPage";
 export type {
   L10n,
   ServiceTier,
