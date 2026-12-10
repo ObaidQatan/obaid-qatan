@@ -12,6 +12,11 @@ import {
   Mail,
   CloudCog,
   PencilRuler,
+  UserCog,
+  ScanEye,
+  LifeBuoy,
+  Handshake,
+  RefreshCw,
   Zap,
   Droplets,
 } from "lucide-react";
@@ -30,6 +35,11 @@ const navItems = [
 const services = [
   { id: "mco", icon: CloudCog, label: "managedCloudOperations" },
   { id: "sam", icon: PencilRuler, label: "supportAndMaintenance" },
+  { id: "fractional-cto", icon: UserCog, label: "fractionalCto" },
+  { id: "ai-development-supervision", icon: ScanEye, label: "aiDevelopmentSupervision" },
+  { id: "ai-code-rescue", icon: LifeBuoy, label: "aiCodeRescue" },
+  { id: "technical-co-founder", icon: Handshake, label: "technicalCoFounder" },
+  { id: "legacy-software-modernization", icon: RefreshCw, label: "legacySoftwareModernization" },
 ];
 
 export function Sidebar({
