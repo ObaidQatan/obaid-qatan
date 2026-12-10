@@ -17,14 +17,14 @@ import { Link } from "@/i18n/routing";
 import Image from "next/image";
 import { CursorTrigger } from "../animate-ui/primitives/animate/cursor";
 import { useBrand } from "../brand-provider";
-import { whatsappGeneralMeetingLink } from "@/lib/data/services/contact";
+import { CONTACT_EMAIL, whatsappGeneralMeetingLink } from "@/lib/data/services/contact";
 
 export function Contact() {
   const t = useTranslations("common");
   const locale = useLocale() as "en" | "ar" | "id";
   const { brand } = useBrand();
   const [copied, setCopied] = useState(false);
-  const email = "ogaten27@gmail.com";
+  const email = CONTACT_EMAIL;
   const whatsapp = "+91 7899359479";
 
   const copyEmail = () => {
@@ -161,7 +161,7 @@ export function Contact() {
               >
                 <a href={`mailto:${email}`} aria-label="say-hello-link">
                   {t("orEmailMe")}
-                  <ExternalLink className="ml-2 w-4 h-4" />
+                  <ExternalLink className="me-2 w-4 h-4" />
                 </a>
               </Button>
             </div>
