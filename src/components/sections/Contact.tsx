@@ -1,6 +1,6 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import {
@@ -17,9 +17,11 @@ import { Link } from "@/i18n/routing";
 import Image from "next/image";
 import { CursorTrigger } from "../animate-ui/primitives/animate/cursor";
 import { useBrand } from "../brand-provider";
+import { whatsappMeetingLink } from "@/lib/data/services/contact";
 
 export function Contact() {
   const t = useTranslations("common");
+  const locale = useLocale() as "en" | "ar" | "id";
   const { brand } = useBrand();
   const [copied, setCopied] = useState(false);
   const email = "ogaten27@gmail.com";
@@ -127,18 +129,45 @@ export function Contact() {
             </a>
           </CursorTrigger>
 
-          <div className="pt-8">
-            <Button
-              size="lg"
-              className="rounded-full h-14 px-8 font-bold"
-              asChild
-              aria-label="say-hello-btn"
-            >
-              <a href={`mailto:${email}`} aria-label="say-hello-link">
-                {t("sayHello") || "Say Hello"}
-                <ExternalLink className="ml-2 w-5 h-5" />
-              </a>
-            </Button>
+          <div className="pt-8 space-y-4">
+            <CursorTrigger asChild type="pointer">
+              <Button
+                size="lg"
+                className="rounded-full h-14 px-8 font-bold"
+                asChild
+                aria-label="book-free-meeting-btn"
+              >
+                <a
+                  href={whatsappMeetingLink(
+                    locale === "ar" ? "خدماتك" : locale === "id" ? "layanan Anda" : "your services",
+                    locale,
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="book-free-meeting-link"
+                >
+                  <MessageCircle className="mr-2 w-5 h-5" />
+                  {t("bookFreeMeeting")}
+                </a>
+              </Button>
+            </CursorTrigger>
+            <p className="text-xs sm:text-sm text-muted-foreground max-w-xl">
+              {t("meetingSmallPrint")}
+            </p>
+            <div className="pt-2">
+              <Button
+                size="lg"
+                variant="outline"
+                className="rounded-full h-12 px-6 font-bold"
+                asChild
+                aria-label="say-hello-btn"
+              >
+                <a href={`mailto:${email}`} aria-label="say-hello-link">
+                  {t("orEmailMe")}
+                  <ExternalLink className="ml-2 w-4 h-4" />
+                </a>
+              </Button>
+            </div>
           </div>
         </div>
 
