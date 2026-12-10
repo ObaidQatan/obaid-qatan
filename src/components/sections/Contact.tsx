@@ -17,7 +17,7 @@ import { Link } from "@/i18n/routing";
 import Image from "next/image";
 import { CursorTrigger } from "../animate-ui/primitives/animate/cursor";
 import { useBrand } from "../brand-provider";
-import { whatsappMeetingLink } from "@/lib/data/services/contact";
+import { whatsappGeneralMeetingLink } from "@/lib/data/services/contact";
 
 export function Contact() {
   const t = useTranslations("common");
@@ -138,15 +138,12 @@ export function Contact() {
                 aria-label="book-free-meeting-btn"
               >
                 <a
-                  href={whatsappMeetingLink(
-                    locale === "ar" ? "خدماتك" : locale === "id" ? "layanan Anda" : "your services",
-                    locale,
-                  )}
+                  href={whatsappGeneralMeetingLink(locale)}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="book-free-meeting-link"
                 >
-                  <MessageCircle className="mr-2 w-5 h-5" />
+                  <MessageCircle className="me-2 w-5 h-5" />
                   {t("bookFreeMeeting")}
                 </a>
               </Button>
