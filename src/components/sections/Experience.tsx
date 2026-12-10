@@ -6,6 +6,12 @@ import { cn } from "@/lib/utils";
 import { camelCase, startCase } from "lodash";
 import { workExperience } from "@/lib/data/profile";
 
+// Lines already describing leadership, architecture, mentoring, or delivery
+// ownership get visual prominence (matched against the English source line,
+// which doubles as the translation key).
+const LEADERSHIP_LINE =
+  /leading|mentoring|architected|scrum|interviewing|from a to z|spotting risks/i;
+
 export function Experience() {
   const t = useTranslations("profile");
   const locale = useLocale();
@@ -68,7 +74,13 @@ export function Experience() {
                             {t(`workExperienceContent.${camelCase(line)}`)}
                           </h3>
                         ) : (
-                          <p className="text-inherit text-sm leading-relaxed">
+                          <p
+                            className={cn(
+                              "text-inherit text-sm leading-relaxed",
+                              LEADERSHIP_LINE.test(line) &&
+                                "text-foreground font-medium",
+                            )}
+                          >
                             {t(`workExperienceContent.${camelCase(line)}`)}
                           </p>
                         )}
