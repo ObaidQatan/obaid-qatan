@@ -4,11 +4,12 @@ import { getTranslations } from "next-intl/server";
 import LanguageSelector from "@/components/common/language-selector";
 import { ProjectPage } from "@/components/services";
 import { legacyModernizationContent } from "@/lib/data/services/legacyModernization";
+import { ServiceJsonLd, serviceAlternates, siteBaseUrl } from "@/lib/seo/service-json-ld";
 
 const descriptions: Record<string, string> = {
-  en: "Assessment and phased modernization of existing software: outdated code, difficult integrations, and careful data migration — scoped to your actual system and business needs.",
-  ar: "تقييم وتحديث مرحلي للبرمجيات القديمة: شيفرة قديمة، تكاملات صعبة، وترحيل بيانات دقيق — بنطاق يناسب نظامك الفعلي واحتياجات عملك.",
-  id: "Penilaian dan modernisasi bertahap perangkat lunak yang ada: kode usang, integrasi sulit, dan migrasi data yang hati-hati — sesuai dengan sistem Anda yang sebenarnya dan kebutuhan bisnis.",
+  en: "Assessment and phased modernization of existing software: outdated code, difficult integrations, and careful data migration, scoped to your actual system and business needs.",
+  ar: "تقييم وتحديث مرحلي للبرمجيات القديمة: شيفرة قديمة، تكاملات صعبة، وترحيل بيانات دقيق, بنطاق يناسب نظامك الفعلي واحتياجات عملك.",
+  id: "Penilaian dan modernisasi bertahap perangkat lunak yang ada: kode usang, integrasi sulit, dan migrasi data yang hati-hati, sesuai dengan sistem Anda yang sebenarnya dan kebutuhan bisnis.",
 };
 
 export async function generateMetadata({
@@ -18,9 +19,19 @@ export async function generateMetadata({
 }) {
   const { locale } = await params;
   const t = await getTranslations("common");
+  const title = t("appName") + " | " + t("legacySoftwareModernization");
+  const description = descriptions[locale] ?? descriptions.en;
   return {
-    title: t("appName") + " | " + t("legacySoftwareModernization"),
-    description: descriptions[locale] ?? descriptions.en,
+    title,
+    description,
+    alternates: serviceAlternates("legacy-software-modernization", locale),
+    openGraph: {
+      title,
+      description,
+      url: `${siteBaseUrl}/${locale}/pricing/legacy-software-modernization`,
+      type: "website",
+    },
+    twitter: { card: "summary_large_image" },
   };
 }
 
@@ -42,6 +53,10 @@ const LegacySoftwareModernization = async ({
       <ProjectPage
         content={legacyModernizationContent[locale as keyof typeof legacyModernizationContent]}
         locale={locale as "en" | "ar" | "id"}
+      />
+      <ServiceJsonLd
+        content={legacyModernizationContent[locale as keyof typeof legacyModernizationContent]}
+        path={`/${locale}/pricing/legacy-software-modernization`}
       />
     </section>
   );

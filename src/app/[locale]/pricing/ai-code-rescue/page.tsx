@@ -4,11 +4,12 @@ import { getTranslations } from "next-intl/server";
 import LanguageSelector from "@/components/common/language-selector";
 import { ProjectPage } from "@/components/services";
 import { aiCodeRescueContent } from "@/lib/data/services/aiCodeRescue";
+import { ServiceJsonLd, serviceAlternates, siteBaseUrl } from "@/lib/seo/service-json-ld";
 
 const descriptions: Record<string, string> = {
-  en: "Paid technical assessment of AI-built applications — findings, prioritized risks, and a practical repair plan — followed by separately scoped repair and productionization work.",
-  ar: "تقييم تقني مدفوع للتطبيقات المبنية بالذكاء الاصطناعي — نتائج ومخاطر مرتبة حسب الأولوية وخطة إصلاح عملية — يليه عمل إصلاح وتجهيز للإنتاج بنطاق منفصل.",
-  id: "Penilaian teknis berbayar untuk aplikasi hasil AI — temuan, risiko berprioritas, dan rencana perbaikan praktis — dilanjutkan pekerjaan perbaikan dan kesiapan produksi yang terpisah.",
+  en: "Paid technical assessment of AI-built applications: findings, prioritized risks, and a practical repair plan, followed by separately scoped repair and productionization work.",
+  ar: "تقييم تقني مدفوع للتطبيقات المبنية بالذكاء الاصطناعي، نتائج ومخاطر مرتبة حسب الأولوية وخطة إصلاح عملية، يليه عمل إصلاح وتجهيز للإنتاج بنطاق منفصل.",
+  id: "Penilaian teknis berbayar untuk aplikasi hasil AI: temuan, risiko berprioritas, dan rencana perbaikan praktis, dilanjutkan pekerjaan perbaikan dan kesiapan produksi yang terpisah.",
 };
 
 export async function generateMetadata({
@@ -18,9 +19,19 @@ export async function generateMetadata({
 }) {
   const { locale } = await params;
   const t = await getTranslations("common");
+  const title = t("appName") + " | " + t("aiCodeRescue");
+  const description = descriptions[locale] ?? descriptions.en;
   return {
-    title: t("appName") + " | " + t("aiCodeRescue"),
-    description: descriptions[locale] ?? descriptions.en,
+    title,
+    description,
+    alternates: serviceAlternates("ai-code-rescue", locale),
+    openGraph: {
+      title,
+      description,
+      url: `${siteBaseUrl}/${locale}/pricing/ai-code-rescue`,
+      type: "website",
+    },
+    twitter: { card: "summary_large_image" },
   };
 }
 
@@ -42,6 +53,10 @@ const AiCodeRescue = async ({
       <ProjectPage
         content={aiCodeRescueContent[locale as keyof typeof aiCodeRescueContent]}
         locale={locale as "en" | "ar" | "id"}
+      />
+      <ServiceJsonLd
+        content={aiCodeRescueContent[locale as keyof typeof aiCodeRescueContent]}
+        path={`/${locale}/pricing/ai-code-rescue`}
       />
     </section>
   );
