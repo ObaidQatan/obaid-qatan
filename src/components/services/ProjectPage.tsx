@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { AlertTriangle, Check, Minus, Plus } from "lucide-react";
+import { AlertTriangle, Check } from "lucide-react";
 
 import type { ProjectContent } from "@/lib/data/services/types";
-import { ServiceCta } from "@/components/services";
+import { FaqItem, ServiceCta } from "@/components/services";
 import { CursorProvider } from "@/components/animate-ui/components/animate/cursor";
 import { cn } from "@/lib/utils";
 
@@ -43,39 +43,6 @@ function BulletList({ items }: { items: string[] }) {
   );
 }
 
-function FaqItem({
-  item,
-  isOpen,
-  onToggle,
-}: {
-  item: { q: string; a: string };
-  isOpen: boolean;
-  onToggle: () => void;
-}) {
-  return (
-    <div className={cn(card)}>
-      <button
-        type="button"
-        onClick={onToggle}
-        aria-expanded={isOpen}
-        className="flex w-full items-center justify-between gap-3 text-left cursor-pointer"
-      >
-        <span className="font-medium">{item.q}</span>
-        {isOpen ? (
-          <Minus className="size-4 shrink-0 text-primary" />
-        ) : (
-          <Plus className="size-4 shrink-0 text-primary" />
-        )}
-      </button>
-      {isOpen && (
-        <p className="text-sm text-muted-foreground border-t pt-3">
-          {item.a}
-        </p>
-      )}
-    </div>
-  );
-}
-
 export function ProjectPage({
   content,
   locale,
@@ -96,7 +63,7 @@ export function ProjectPage({
           <p className="text-sm sm:text-base text-muted-foreground">
             {content.hero.subtitle}
           </p>
-          <ServiceCta cta={content.cta} locale={locale} />
+          <ServiceCta cta={content.cta} locale={locale} variant="compact" />
         </header>
 
         {/* Recognizable warning signs */}
