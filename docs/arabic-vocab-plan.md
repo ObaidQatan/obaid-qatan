@@ -1,7 +1,11 @@
 # Arabic Copy Overhaul — Saudi-Lean Simple Vocab Plan
 
 Audience: founders launching startups with AI, NOT senior developers or language purists.
-Tone: friendly Saudi business Arabic (عامية مفهومة مع لمسة سعودية), short sentences, zero MSA formality, zero AI-slop flavor.
+Tone: simple Saudi business Arabic. Full first-person sentences that explain value and reassurance ("أقوم بـ..." / "أكون معك...") — NOT terse dialect fragments and NOT formal MSA. The owner's hero bullets are the reference style:
+- أقوم باتخاذ قرارات تقنية مبنية على أسس مثبتة وتجارب مكثفة.
+- أقوم بتحويل متطلبات البزنس إلى أنظمة غير مريضة تخدم أغراضها بكفاءة.
+- أقوم بقيادة وإرشاد المطورين و عمليات التطوير بالذكاء الاصطناعي.
+- أكون معك بعد التسليم خلال مرحلة إطلاق المشروع في حال صار أي شي.
 
 ## Global rules
 
