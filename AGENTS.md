@@ -66,15 +66,19 @@ This file contains project-specific context for AI coding agents working on the 
 │   │   │   ├── pricing/        # Service pages (mco, sam, fractional-cto,
 │   │   │   │                   # ai-development-supervision, ai-code-rescue,
 │   │   │   │                   # technical-co-founder, legacy-software-modernization)
+│   │   │   ├── services/       # Hidden SEO/AI-search hub page (all 7 services, no nav links)
 │   │   │   └── (legal)/        # Privacy policy & terms and conditions
 │   │   ├── pricing/            # Non-localized fallback pricing routes
+│   │   ├── services/           # Root fallback services hub
+│   │   ├── sitemap.ts          # SEO sitemap (all routes incl. hub)
+│   │   ├── robots.ts           # robots.txt
 │   │   └── (legal)/            # Non-localized fallback legal routes
 │   ├── components/
 │   │   ├── animate-ui/         # Custom cursor & tooltip primitives from animate-ui registry
 │   │   ├── common/             # Shared components (language selector)
 │   │   ├── layout/             # Layout pieces (Navbar, Sidebar, PageWrapper, JSONLD, etc.)
 │   │   ├── sections/           # Landing-page sections (Hero, Services, Skills, Experience, Projects, Contact) and Markdown content blocks
-│   │   ├── services/           # Service-page templates (RetainerPage, ProjectPage, PartnershipPage) + ServiceCta
+│   │   ├── services/           # Service-page templates (RetainerPage, ProjectPage, PartnershipPage) + ServiceCta + shared FaqItem accordion (framer-motion). ServiceCta has a `variant` prop: "compact" (buttons + small print only) for hero placement, "full" (adds the after-payment block) for page end. Service pages carry OpenGraph/canonical metadata and Service+FAQPage JSON-LD.
 │   │   ├── brand-provider.tsx  # brand-mode state + next-themes wrapper
 │   │   ├── theme-provider.tsx  # next-themes wrapper (kept for compatibility)
 │   │   └── ui/                 # shadcn/ui components (button, avatar, badge, dialog, etc.)
@@ -266,6 +270,7 @@ When adding a new external image source, update `next.config.mjs` under `images.
 8. **`.backup_legacy/`** contains an older version of the site and is excluded from TypeScript compilation in `tsconfig.json`.
 9. **No booking integration exists.** The "Book a Free 30-Minute Meeting" CTA is a prefilled WhatsApp link (`wa.me/917899359479`) built in `src/lib/data/services/contact.ts`, with a `mailto:` fallback. Never invent a booking URL.
 10. **Sidebar service links open in a new tab** (`target="_blank"`, site-owner decision) and use the localized `Link` from `@/i18n/routing`, which auto-prefixes the active locale.
+11. **Copy conventions (owner preferences):** no em dashes ("—") anywhere in copy; Arabic text uses the Arabic comma "،"; services are listed AI-first (AI Code Rescue, AI Development Supervision) in the sidebar and Services section; the `/services` hub page is deliberately not linked from any navigation.
 
 ---
 
