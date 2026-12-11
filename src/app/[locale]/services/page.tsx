@@ -5,19 +5,19 @@ import { ServicesHub } from "@/components/services-hub";
 
 const metadata: Record<string, { title: string; description: string }> = {
   en: {
-    title: "Obaid Qatan | Services",
+    title: "Eng. Obaid Qatan | Services",
     description:
-      "All services offered by Obaid Qatan: Managed Cloud Operations, Support and Maintenance, Fractional CTO, AI Development Supervision, AI Code Rescue, Technical Co-founder, and Legacy Software Modernization, with pricing tiers and FAQs.",
+      "All services offered by Eng. Obaid Qatan: AI Code Rescue, AI Development Supervision, Fractional CTO, Technical Co-founder, Legacy Software Modernization, Managed Cloud Operations, and Support and Maintenance, with pricing tiers and FAQs.",
   },
   ar: {
-    title: "عبيد قطان | الخدمات",
+    title: "المهندس عبيد قطن | الخدمات",
     description:
-      "جميع خدمات عبيد قطان: العمليات السحابية المُدارة، الدعم والصيانة، المدير التقني الجزئي، الإشراف على تطوير الذكاء الاصطناعي، إنقاذ الشيفرة البرمجية، الشريك التقني المؤسس، وتحديث البرمجيات القديمة، مع خطط الأسعار والأسئلة الشائعة.",
+      "جميع خدمات المهندس عبيد قطن: إنقاذ الأكواد بالذكاء الاصطناعي، الإشراف على تطوير الذكاء الاصطناعي، المدير التقني الجزئي، الشريك التقني المؤسس، تحديث الأنظمة القديمة، العمليات السحابية المُدارة، والدعم والصيانة، مع خطط الأسعار والأسئلة الشائعة.",
   },
   id: {
-    title: "Obaid Qatan | Layanan",
+    title: "Eng. Obaid Qatan | Layanan",
     description:
-      "Semua layanan yang ditawarkan oleh Obaid Qatan: Managed Cloud Operations, Support and Maintenance, Fractional CTO, AI Development Supervision, AI Code Rescue, Technical Co-founder, dan Legacy Software Modernization, dengan tingkat harga dan FAQ.",
+      "Semua layanan yang ditawarkan oleh Eng. Obaid Qatan: AI Code Rescue, AI Development Supervision, Fractional CTO, Technical Co-founder, Legacy Software Modernization, Managed Cloud Operations, dan Support and Maintenance, dengan tingkat harga dan FAQ.",
   },
 };
 

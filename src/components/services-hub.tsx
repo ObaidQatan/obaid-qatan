@@ -11,19 +11,19 @@ import type { ServiceTier } from "@/lib/data/services/types";
 type Locale = "en" | "ar" | "id";
 
 const slugs = [
-  "mco",
-  "sam",
-  "fractional-cto",
-  "ai-development-supervision",
   "ai-code-rescue",
+  "ai-development-supervision",
+  "fractional-cto",
   "technical-co-founder",
   "legacy-software-modernization",
+  "mco",
+  "sam",
 ] as const;
 
 const intro: Record<Locale, string> = {
-  en: "Services offered by Obaid Qatan: Managed Cloud Operations, Support and Maintenance, Fractional CTO, AI Development Supervision, AI Code Rescue, Technical Co-founder, and Legacy Software Modernization. Below is a condensed overview of each service, who it is for, pricing tiers, and frequently asked questions, with links to the full service pages.",
-  ar: "الخدمات التي يقدمها عبيد قطان: العمليات السحابية المُدارة، الدعم والصيانة، المدير التقني الجزئي، الإشراف على تطوير الذكاء الاصطناعي، إنقاذ الشيفرة البرمجية، الشريك التقني المؤسس، وتحديث البرمجيات القديمة. فيما يلي نظرة موجزة على كل خدمة ولمن هي، وخطط الأسعار، والأسئلة الشائعة، مع روابط إلى الصفحات الكاملة.",
-  id: "Layanan yang ditawarkan oleh Obaid Qatan: Managed Cloud Operations, Support and Maintenance, Fractional CTO, AI Development Supervision, AI Code Rescue, Technical Co-founder, dan Legacy Software Modernization. Berikut ringkasan setiap layanan, untuk siapa layanan ini, tingkat harga, dan pertanyaan yang sering diajukan, dengan tautan ke halaman layanan lengkap.",
+  en: "Services offered by Eng. Obaid Qatan: AI Code Rescue, AI Development Supervision, Fractional CTO, Technical Co-founder, Legacy Software Modernization, Managed Cloud Operations, and Support and Maintenance. Below is a condensed overview of each service, who it is for, pricing tiers, and frequently asked questions, with links to the full service pages.",
+  ar: "الخدمات التي يقدمها المهندس عبيد قطن: إنقاذ الأكواد بالذكاء الاصطناعي، الإشراف على تطوير الذكاء الاصطناعي، المدير التقني الجزئي، الشريك التقني المؤسس، تحديث الأنظمة القديمة، العمليات السحابية المُدارة، والدعم والصيانة. فيما يلي ملخص سريع عن كل خدمة ولمن هي، وخطط الأسعار، والأسئلة الشائعة، مع روابط إلى الصفحات الكاملة.",
+  id: "Layanan yang ditawarkan oleh Eng. Obaid Qatan: AI Code Rescue, AI Development Supervision, Fractional CTO, Technical Co-founder, Legacy Software Modernization, Managed Cloud Operations, dan Support and Maintenance. Berikut ringkasan setiap layanan, untuk siapa layanan ini, tingkat harga, dan pertanyaan yang sering diajukan, dengan tautan ke halaman layanan lengkap.",
 };
 
 interface HubService {
@@ -47,9 +47,9 @@ function collectTiers(content: unknown): ServiceTier[] {
 }
 
 const hubServices: { slug: string; l10n: Record<Locale, unknown> }[] = [
-  { slug: "fractional-cto", l10n: fractionalCtoContent },
-  { slug: "ai-development-supervision", l10n: aiDevelopmentSupervisionContent },
   { slug: "ai-code-rescue", l10n: aiCodeRescueContent },
+  { slug: "ai-development-supervision", l10n: aiDevelopmentSupervisionContent },
+  { slug: "fractional-cto", l10n: fractionalCtoContent },
   { slug: "technical-co-founder", l10n: technicalCoFounderContent },
   {
     slug: "legacy-software-modernization",
@@ -71,25 +71,9 @@ export async function ServicesHub({ locale }: { locale: Locale }) {
   return (
     <main className="max-w-[900px] mx-auto px-[20px] py-10 text-foreground">
       <h1 className="text-3xl font-bold mb-4">
-        {locale === "ar" ? "خدمات عبيد قطان" : locale === "id" ? "Layanan Obaid Qatan" : "Obaid Qatan - Services"}
+        {locale === "ar" ? "خدمات المهندس عبيد قطن" : locale === "id" ? "Layanan Eng. Obaid Qatan" : "Eng. Obaid Qatan - Services"}
       </h1>
       <p className="mb-8 leading-relaxed">{intro[locale]}</p>
-
-      <section className="mb-10">
-        <h2 className="text-2xl font-semibold mb-2">{t("managedCloudOperations")}</h2>
-        <p className="mb-2 leading-relaxed">{t("servicesCard.mco")}</p>
-        <a href={`${prefix}/pricing/mco`} className="underline">
-          {t("servicesCard.learnMore")} →
-        </a>
-      </section>
-
-      <section className="mb-10">
-        <h2 className="text-2xl font-semibold mb-2">{t("supportAndMaintenance")}</h2>
-        <p className="mb-2 leading-relaxed">{t("servicesCard.sam")}</p>
-        <a href={`${prefix}/pricing/sam`} className="underline">
-          {t("servicesCard.learnMore")} →
-        </a>
-      </section>
 
       {services.map(({ slug, content }) => (
         <section key={slug} className="mb-12">
@@ -137,6 +121,22 @@ export async function ServicesHub({ locale }: { locale: Locale }) {
           </a>
         </section>
       ))}
+
+      <section className="mb-10">
+        <h2 className="text-2xl font-semibold mb-2">{t("managedCloudOperations")}</h2>
+        <p className="mb-2 leading-relaxed">{t("servicesCard.mco")}</p>
+        <a href={`${prefix}/pricing/mco`} className="underline">
+          {t("servicesCard.learnMore")} →
+        </a>
+      </section>
+
+      <section className="mb-10">
+        <h2 className="text-2xl font-semibold mb-2">{t("supportAndMaintenance")}</h2>
+        <p className="mb-2 leading-relaxed">{t("servicesCard.sam")}</p>
+        <a href={`${prefix}/pricing/sam`} className="underline">
+          {t("servicesCard.learnMore")} →
+        </a>
+      </section>
     </main>
   );
 }

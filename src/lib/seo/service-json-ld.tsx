@@ -39,7 +39,7 @@ export function ServiceJsonLd({
         description: content.hero.subtitle,
         provider: {
           "@type": "Person",
-          name: "Obaid Qatan",
+          name: "Eng. Obaid Qatan",
           url: "https://obaid.saas-tech.net",
         },
         url,
