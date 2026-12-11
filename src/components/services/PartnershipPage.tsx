@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Check, Minus } from "lucide-react";
 
 import type { PartnershipContent } from "@/lib/data/services/types";
-import { FaqItem, ServiceCta } from "@/components/services";
+import { FaqItem, LinkedText, ServiceCta } from "@/components/services";
 import { CursorProvider } from "@/components/animate-ui/components/animate/cursor";
 import { cn } from "@/lib/utils";
 
@@ -30,13 +30,21 @@ function Section({
   );
 }
 
-function BulletList({ items }: { items: string[] }) {
+function BulletList({
+  items,
+  locale,
+}: {
+  items: string[];
+  locale: "en" | "ar" | "id";
+}) {
   return (
     <ul className="space-y-2 text-sm sm:text-base text-muted-foreground">
       {items.map((item, i) => (
         <li key={i} className="flex gap-2">
           <Check className="size-4 shrink-0 mt-1 text-primary" />
-          <span>{item}</span>
+          <span>
+            <LinkedText text={item} locale={locale} />
+          </span>
         </li>
       ))}
     </ul>
@@ -69,7 +77,7 @@ export function PartnershipPage({
         {/* Who this is for */}
         <Section title={content.whoFor.heading}>
           <div className={cn(card)}>
-            <BulletList items={content.whoFor.items} />
+            <BulletList items={content.whoFor.items} locale={locale} />
           </div>
         </Section>
 
@@ -85,7 +93,7 @@ export function PartnershipPage({
         {/* What I bring */}
         <Section title={content.whatIBring.heading}>
           <div className={cn(card)}>
-            <BulletList items={content.whatIBring.items} />
+            <BulletList items={content.whatIBring.items} locale={locale} />
           </div>
         </Section>
 
@@ -96,7 +104,7 @@ export function PartnershipPage({
               <h3 className="font-heading font-semibold">
                 {content.responsibilities.partnerHeading}
               </h3>
-              <BulletList items={content.responsibilities.partner} />
+              <BulletList items={content.responsibilities.partner} locale={locale} />
             </div>
             <div className={cn(card)}>
               <h3 className="font-heading font-semibold">
@@ -161,13 +169,14 @@ export function PartnershipPage({
                 <p className="text-sm text-muted-foreground">
                   {tier.description}
                 </p>
-                <BulletList items={tier.features} />
+                <BulletList items={tier.features} locale={locale} />
               </div>
             ))}
           </div>
           <p className="text-xs sm:text-sm text-muted-foreground">
             {content.pricing.note}
           </p>
+          <ServiceCta cta={content.cta} locale={locale} />
         </Section>
 
         {/* FAQ */}
@@ -185,7 +194,7 @@ export function PartnershipPage({
         </Section>
 
         {/* Closing CTA */}
-        <ServiceCta cta={content.cta} locale={locale} />
+        <ServiceCta cta={content.cta} locale={locale} variant="compact" />
       </div>
     </CursorProvider>
   );

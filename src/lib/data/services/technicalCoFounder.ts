@@ -20,8 +20,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         "You are a non-technical founder with a business or product vision that needs technical leadership to become real.",
         "You have started building, but there is no experienced engineer making the technical decisions.",
         "You need someone to own architecture, execution, and developer coordination so you can focus on the business.",
-        "You want senior technical involvement without hiring a full-time CTO or technical lead.",
-        "If you already have a strong technical team and only need guidance rather than hands-on leadership, the Fractional CTO or AI Development Supervision service fits better.",
+        "You want senior technical involvement without hiring a full-time CTO or technical lead. If you already have a strong technical team and only need guidance rather than hands-on leadership, the [Fractional CTO](/pricing/fractional-cto) or [AI Development Supervision](/pricing/ai-development-supervision) service fits better.",
       ],
     },
     whatToExpect: {
@@ -169,8 +168,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         "أنت مؤسس غير تقني لديك رؤية تجارية أو منتجية تحتاج إلى قيادة تقنية لتصبح حقيقة.",
         "بدأت البناء، لكن لا يوجد مهندس خبير يتخذ القرارات التقنية.",
         "تحتاج من يتولى المعمارية والتنفيذ وتنسيق المطورين لتتفرغ أنت للعمل التجاري.",
-        "تريد مشاركة تقنية بمستوى خبير دون توظيف مدير تقني بدوام كامل.",
-        "إذا كان لديك فريق تقني قوي بالفعل وتحتاج إلى توجيه فقط لا قيادة عملية، فخدمة المدير التقني الجزئي (Fractional CTO) أو خدمة الإشراف على تطوير الذكاء الاصطناعي (AI Development Supervision) هي الأنسب.",
+        "تريد مشاركة تقنية بمستوى خبير دون توظيف مدير تقني بدوام كامل. إذا كان لديك فريق تقني قوي بالفعل وتحتاج إلى توجيه فقط لا قيادة عملية، فخدمة [المدير التقني الجزئي (Fractional CTO)](/pricing/fractional-cto) أو خدمة [الإشراف على تطوير الذكاء الاصطناعي (AI Development Supervision)](/pricing/ai-development-supervision) هي الأنسب.",
       ],
     },
     whatToExpect: {
@@ -318,8 +316,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         "Anda adalah pendiri non-teknis dengan visi bisnis atau produk yang membutuhkan kepemimpinan teknis untuk menjadi nyata.",
         "Anda sudah mulai membangun, tetapi tidak ada engineer berpengalaman yang mengambil keputusan teknis.",
         "Anda membutuhkan seseorang yang mengelola arsitektur, eksekusi, dan koordinasi developer agar Anda bisa fokus pada bisnis.",
-        "Anda menginginkan keterlibatan teknis senior tanpa merekrut CTO atau technical lead penuh waktu.",
-        "Jika Anda sudah punya tim teknis yang kuat dan hanya butuh panduan, bukan kepemimpinan langsung, layanan Fractional CTO atau AI Development Supervision lebih sesuai.",
+        "Anda menginginkan keterlibatan teknis senior tanpa merekrut CTO atau technical lead penuh waktu. Jika Anda sudah punya tim teknis yang kuat dan hanya butuh panduan, bukan kepemimpinan langsung, layanan [Fractional CTO](/pricing/fractional-cto) atau [AI Development Supervision](/pricing/ai-development-supervision) lebih sesuai.",
       ],
     },
     whatToExpect: {

@@ -17,13 +17,12 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
     whoFor: {
       heading: "Who this is for",
       items: [
-        "You have a product or MVP and a development team, but no senior technical leader.",
+        "You have a product or MVP and a development team, but no senior technical leader. If you do not have a team yet, the [Technical Co-founder](/pricing/technical-co-founder) service covers hands-on execution and leadership, and building a team can be scoped as part of the work.",
         "You are a founder making technical decisions without an experienced engineer to check them.",
         "Your developers are capable, but they need direction, review, and priorities.",
         "You are scaling and need architecture and technology decisions made carefully.",
         "You need to run technical interviews and evaluate candidates before hiring.",
         "You want to make sure only genuinely skilled developers get hired.",
-        "If you do not have a development team yet, the Technical Co-founder service covers hands-on execution and leadership, and building a team can be scoped as part of the work.",
       ],
     },
     problem: {
@@ -173,13 +172,12 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
     whoFor: {
       heading: "لمن هذه الخدمة",
       items: [
-        "لديك منتج أو نسخة أولية وفريق تطوير، لكن لا يوجد قائد تقني خبير.",
+        "لديك منتج أو نسخة أولية وفريق تطوير، لكن لا يوجد قائد تقني خبير. إذا لم يكن لديك فريق تطوير بعد، فخدمة [الشريك التقني المؤسس (Technical Co-founder)](/pricing/technical-co-founder) تغطي التنفيذ والقيادة العملية، ويمكن تحديد نطاق بناء الفريق ضمن العمل.",
         "أنت مؤسس تتخذ قرارات تقنية دون مهندس خبير يراجعها معك.",
         "مطوروك أكفاء لكنهم يحتاجون إلى توجيه ومراجعة وأولويات.",
         "منتجك ينمو وتحتاج إلى قرارات معمارية وتقنية مدروسة.",
         "تحتاج إلى إجراء مقابلات تقنية وتقييم المرشحين قبل التوظيف.",
         "تريد التأكد من توظيف مطورين ماهرين فعلاً لا يدّعون الخبرة فقط.",
-        "إذا لم يكن لديك فريق تطوير بعد، فخدمة الشريك التقني المؤسس (Technical Co-founder) تغطي التنفيذ والقيادة العملية، ويمكن تحديد نطاق بناء الفريق ضمن العمل.",
       ],
     },
     problem: {
@@ -329,13 +327,12 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
     whoFor: {
       heading: "Untuk siapa layanan ini",
       items: [
-        "Anda punya produk atau MVP dan tim developer, tetapi belum punya pemimpin teknis senior.",
+        "Anda punya produk atau MVP dan tim developer, tetapi belum punya pemimpin teknis senior. Jika Anda belum punya tim, layanan [Technical Co-founder](/pricing/technical-co-founder) mencakup eksekusi dan kepemimpinan langsung, dan pembangunan tim dapat dijadikan bagian dari lingkup kerja.",
         "Anda founder yang mengambil keputusan teknis tanpa engineer berpengalaman yang memeriksanya.",
         "Developer Anda mampu, tetapi butuh arahan, ulasan, dan prioritas.",
         "Produk Anda berkembang dan Anda butuh keputusan arsitektur dan teknologi yang matang.",
         "Anda perlu melakukan wawancara teknis dan mengevaluasi kandidat sebelum merekrut.",
         "Anda ingin memastikan hanya developer yang benar-benar terampil yang direkrut.",
-        "Jika Anda belum punya tim developer, layanan Technical Co-founder mencakup eksekusi dan kepemimpinan langsung, dan pembangunan tim dapat dijadikan bagian dari lingkup kerja.",
       ],
     },
     problem: {

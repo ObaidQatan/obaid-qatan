@@ -1,5 +1,6 @@
 export { ServiceCta } from "./ServiceCta";
 export { FaqItem } from "./FaqItem";
+export { LinkedText } from "./LinkedText";
 export { RetainerPage } from "./RetainerPage";
 export { ProjectPage } from "./ProjectPage";
 export { PartnershipPage } from "./PartnershipPage";

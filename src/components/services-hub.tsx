@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 
+import { LinkedText } from "@/components/services";
 import { aiCodeRescueContent } from "@/lib/data/services/aiCodeRescue";
 import { aiDevelopmentSupervisionContent } from "@/lib/data/services/aiDevelopmentSupervision";
 import { fractionalCtoContent } from "@/lib/data/services/fractionalCto";
@@ -102,7 +103,9 @@ export async function ServicesHub({ locale }: { locale: Locale }) {
               </h3>
               <ul className="list-disc ps-6 mb-4 space-y-1">
                 {content.whoFor.items.map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={item}>
+                    <LinkedText text={item} locale={locale} />
+                  </li>
                 ))}
               </ul>
             </>

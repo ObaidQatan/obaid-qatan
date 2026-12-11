@@ -20,8 +20,7 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
         "Your team uses AI tools to write code, and output is growing faster than it can be checked.",
         "You are shipping AI-generated features but are not sure they are safe and well built.",
         "You want an experienced engineer to review AI-generated code and architecture regularly.",
-        "You need quality guidance for your developers as they adopt AI-assisted development.",
-        "If you have no in-house developers and AI is building the product on its own, the AI Code Rescue service handles quality and repair, and Fractional CTO covers ongoing technical leadership.",
+        "You need quality guidance for your developers as they adopt AI-assisted development. If you have no in-house developers and AI is building the product on its own, [AI Code Rescue](/pricing/ai-code-rescue) handles quality and repair, and [Fractional CTO](/pricing/fractional-cto) covers ongoing technical leadership.",
       ],
     },
     problem: {
@@ -173,8 +172,7 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
         "فريقك يستخدم أدوات الذكاء الاصطناعي لكتابة الشيفرة، والمخرجات تنمو أسرع من القدرة على مراجعتها.",
         "تطلق ميزات مولدة بالذكاء الاصطناعي لكنك غير متأكد من أنها آمنة ومبنية جيداً.",
         "تريد مهندساً خبيراً يراجع الشيفرة والمعمارية المولدة بالذكاء الاصطناعي بانتظام.",
-        "تحتاج إلى توجيه جودي لمطوريك بينما يعتمدون التطوير المدعوم بالذكاء الاصطناعي.",
-        "إذا لم يكن لديك مطورون داخليون والذكاء الاصطناعي يبني المنتج وحده، فخدمة إنقاذ الشيفرة بالذكاء الاصطناعي (AI Code Rescue) تتولى الجودة والإصلاح، وخدمة المدير التقني الجزئي (Fractional CTO) تغطي القيادة التقنية المستمرة.",
+        "تحتاج إلى توجيه جودي لمطوريك بينما يعتمدون التطوير المدعوم بالذكاء الاصطناعي. إذا لم يكن لديك مطورون داخليون والذكاء الاصطناعي يبني المنتج وحده، فخدمة [إنقاذ الشيفرة بالذكاء الاصطناعي (AI Code Rescue)](/pricing/ai-code-rescue) تتولى الجودة والإصلاح، وخدمة [المدير التقني الجزئي (Fractional CTO)](/pricing/fractional-cto) تغطي القيادة التقنية المستمرة.",
       ],
     },
     problem: {
@@ -326,8 +324,7 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
         "Tim Anda menggunakan tools AI untuk menulis kode, dan outputnya bertumbuh lebih cepat dari yang bisa diperiksa.",
         "Anda merilis fitur hasil AI tetapi tidak yakin fitur itu aman dan dibangun dengan baik.",
         "Anda ingin engineer berpengalaman meninjau kode dan arsitektur hasil AI secara rutin.",
-        "Anda butuh panduan kualitas bagi developer saat mereka mengadopsi pengembangan berbantuan AI.",
-        "Jika Anda tidak punya developer internal dan AI yang membangun produk sendirian, layanan AI Code Rescue menangani kualitas dan perbaikan, dan Fractional CTO mencakup kepemimpinan teknis berkelanjutan.",
+        "Anda butuh panduan kualitas bagi developer saat mereka mengadopsi pengembangan berbantuan AI. Jika Anda tidak punya developer internal dan AI yang membangun produk sendirian, layanan [AI Code Rescue](/pricing/ai-code-rescue) menangani kualitas dan perbaikan, dan [Fractional CTO](/pricing/fractional-cto) mencakup kepemimpinan teknis berkelanjutan.",
       ],
     },
     problem: {

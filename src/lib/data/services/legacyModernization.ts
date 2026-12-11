@@ -22,8 +22,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
         "Integrating with new tools or services is painful or impossible.",
         "Only one or two people really understand how the system works.",
         "You avoid updating parts of the system because you are afraid something will break.",
-        "You are worried the system will not keep up as the business grows.",
-        "If the real problem is an unfinished or broken new build rather than an old system, the AI Code Rescue service is the better fit.",
+        "You are worried the system will not keep up as the business grows. If the real problem is an unfinished or broken new build rather than an old system, [AI Code Rescue](/pricing/ai-code-rescue) is the better fit.",
       ],
     },
     whatAddressed: {
@@ -215,8 +214,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
         "التكامل مع أدوات أو خدمات جديدة مؤلم أو مستحيل.",
         "شخص أو شخصان فقط يفهمان فعلاً كيف يعمل النظام.",
         "تتجنب تحديث أجزاء من النظام خوفاً من تعطل شيء ما.",
-        "تقلق من أن النظام لن يواكب نمو النشاط.",
-        "إذا كانت المشكلة الحقيقية بناءً جديداً غير مكتمل أو معطلاً وليس نظاماً قديماً، فخدمة إنقاذ الشيفرة بالذكاء الاصطناعي (AI Code Rescue) هي الأنسب.",
+        "تقلق من أن النظام لن يواكب نمو النشاط. إذا كانت المشكلة الحقيقية بناءً جديداً غير مكتمل أو معطلاً وليس نظاماً قديماً، فخدمة [إنقاذ الشيفرة بالذكاء الاصطناعي (AI Code Rescue)](/pricing/ai-code-rescue) هي الأنسب.",
       ],
     },
     whatAddressed: {
@@ -408,8 +406,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
         "Integrasi dengan alat atau layanan baru terasa menyakitkan atau mustahil.",
         "Hanya satu atau dua orang yang benar-benar memahami cara kerja sistem.",
         "Anda menghindari memperbarui bagian sistem karena takut sesuatu akan rusak.",
-        "Anda khawatir sistem tidak akan mengikuti pertumbuhan bisnis.",
-        "Jika masalah sebenarnya adalah pembangunan baru yang belum selesai atau rusak, bukan sistem lama, layanan AI Code Rescue lebih sesuai.",
+        "Anda khawatir sistem tidak akan mengikuti pertumbuhan bisnis. Jika masalah sebenarnya adalah pembangunan baru yang belum selesai atau rusak, bukan sistem lama, layanan [AI Code Rescue](/pricing/ai-code-rescue) lebih sesuai.",
       ],
     },
     whatAddressed: {

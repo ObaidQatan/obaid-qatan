@@ -22,8 +22,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
         "You are not sure the code is secure or how to check.",
         "Every small change seems to break something else.",
         "Nobody on your team can confidently explain how the code fits together.",
-        "You are worried about what happens when real users arrive.",
-        "If you have not started building yet but plan heavy AI-assisted development, the AI Development Supervision service fits better; if you need ongoing technical leadership, see the Fractional CTO service.",
+        "You are worried about what happens when real users arrive. If you have not started building yet but plan heavy AI-assisted development, [AI Development Supervision](/pricing/ai-development-supervision) fits better; if you need ongoing technical leadership, see [Fractional CTO](/pricing/fractional-cto).",
       ],
     },
     whatAddressed: {
@@ -242,8 +241,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
         "لست متأكداً من أمان الشيفرة ولا تعرف كيف تتحقق منها.",
         "كل تعديل بسيط يبدو أنه يكسر شيئاً آخر.",
         "لا أحد في فريقك يستطيع أن يشرح بوضوح كيف تترابط أجزاء الشيفرة.",
-        "قلق مما سيحدث عندما يصل المستخدمون الحقيقيون.",
-        "إذا لم تبدأ البناء بعد لكنك تخطط للتطوير المكثف المدعوم بالذكاء الاصطناعي، فخدمة الإشراف على تطوير الذكاء الاصطناعي (AI Development Supervision) هي الأنسب؛ وإذا كنت تحتاج قيادة تقنية مستمرة، فراجع خدمة المدير التقني الجزئي (Fractional CTO).",
+        "قلق مما سيحدث عندما يصل المستخدمون الحقيقيون. إذا لم تبدأ البناء بعد لكنك تخطط للتطوير المكثف المدعوم بالذكاء الاصطناعي، فخدمة [الإشراف على تطوير الذكاء الاصطناعي (AI Development Supervision)](/pricing/ai-development-supervision) هي الأنسب؛ وإذا كنت تحتاج قيادة تقنية مستمرة، فراجع خدمة [المدير التقني الجزئي (Fractional CTO)](/pricing/fractional-cto).",
       ],
     },
     whatAddressed: {
@@ -462,8 +460,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
         "Anda tidak yakin kode Anda aman atau tidak tahu cara memeriksanya.",
         "Setiap perubahan kecil tampak merusak sesuatu yang lain.",
         "Tidak ada di tim Anda yang bisa menjelaskan bagaimana kode saling terhubung.",
-        "Anda khawatir tentang apa yang terjadi saat pengguna nyata datang.",
-        "Jika Anda belum mulai membangun tetapi berencana melakukan pengembangan berbantuan AI secara intensif, layanan AI Development Supervision lebih sesuai; jika Anda butuh kepemimpinan teknis berkelanjutan, lihat layanan Fractional CTO.",
+        "Anda khawatir tentang apa yang terjadi saat pengguna nyata datang. Jika Anda belum mulai membangun tetapi berencana melakukan pengembangan berbantuan AI secara intensif, layanan [AI Development Supervision](/pricing/ai-development-supervision) lebih sesuai; jika Anda butuh kepemimpinan teknis berkelanjutan, lihat layanan [Fractional CTO](/pricing/fractional-cto).",
       ],
     },
     whatAddressed: {

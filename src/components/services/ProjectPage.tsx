@@ -4,7 +4,7 @@ import { useState } from "react";
 import { AlertTriangle, Check } from "lucide-react";
 
 import type { ProjectContent } from "@/lib/data/services/types";
-import { FaqItem, ServiceCta } from "@/components/services";
+import { FaqItem, LinkedText, ServiceCta } from "@/components/services";
 import { CursorProvider } from "@/components/animate-ui/components/animate/cursor";
 import { cn } from "@/lib/utils";
 
@@ -30,13 +30,21 @@ function Section({
   );
 }
 
-function BulletList({ items }: { items: string[] }) {
+function BulletList({
+  items,
+  locale,
+}: {
+  items: string[];
+  locale: "en" | "ar" | "id";
+}) {
   return (
     <ul className="space-y-2 text-sm sm:text-base text-muted-foreground">
       {items.map((item, i) => (
         <li key={i} className="flex gap-2">
           <Check className="size-4 shrink-0 mt-1 text-primary" />
-          <span>{item}</span>
+          <span>
+            <LinkedText text={item} locale={locale} />
+          </span>
         </li>
       ))}
     </ul>
@@ -73,7 +81,9 @@ export function ProjectPage({
               {content.warningSigns.items.map((item, i) => (
                 <li key={i} className="flex gap-2">
                   <AlertTriangle className="size-4 shrink-0 mt-1 text-primary" />
-                  <span>{item}</span>
+                  <span>
+                    <LinkedText text={item} locale={locale} />
+                  </span>
                 </li>
               ))}
             </ul>
@@ -83,7 +93,7 @@ export function ProjectPage({
         {/* What can be addressed */}
         <Section title={content.whatAddressed.heading}>
           <div className={cn(card)}>
-            <BulletList items={content.whatAddressed.items} />
+            <BulletList items={content.whatAddressed.items} locale={locale} />
           </div>
         </Section>
 
@@ -131,7 +141,7 @@ export function ProjectPage({
         {/* Deliverables */}
         <Section title={content.deliverables.heading}>
           <div className={cn(card)}>
-            <BulletList items={content.deliverables.items} />
+            <BulletList items={content.deliverables.items} locale={locale} />
           </div>
         </Section>
 
@@ -166,7 +176,7 @@ export function ProjectPage({
                       <p className="text-sm text-muted-foreground">
                         {tier.description}
                       </p>
-                      <BulletList items={tier.features} />
+                      <BulletList items={tier.features} locale={locale} />
                     </div>
                   ))}
                 </div>
@@ -176,6 +186,7 @@ export function ProjectPage({
           <p className="text-xs sm:text-sm text-muted-foreground">
             {content.pricing.note}
           </p>
+          <ServiceCta cta={content.cta} locale={locale} />
         </Section>
 
         {/* Examples (only when present) */}
@@ -204,7 +215,7 @@ export function ProjectPage({
         </Section>
 
         {/* Closing CTA */}
-        <ServiceCta cta={content.cta} locale={locale} />
+        <ServiceCta cta={content.cta} locale={locale} variant="compact" />
       </div>
     </CursorProvider>
   );
