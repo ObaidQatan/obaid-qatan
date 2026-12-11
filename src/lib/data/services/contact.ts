@@ -6,7 +6,7 @@ type Locale = "en" | "ar" | "id";
 function meetingMessage(serviceName: string, locale: Locale): string {
   switch (locale) {
     case "ar":
-      return `مرحباً! أرغب في حجز اجتماع تعارفي مجاني لمدة ٣٠ دقيقة لمناقشة خدمة ${serviceName}.`;
+      return `مرحباً! أبغى أحجز مكالمة تعارف مجانية ٣٠ دقيقة نتكلم فيها عن خدمة ${serviceName}.`;
     case "id":
       return `Halo! Saya ingin memesan sesi perkenalan gratis 30 menit untuk membahas layanan ${serviceName}.`;
     default:
@@ -23,7 +23,7 @@ export function whatsappMeetingLink(serviceName: string, locale: Locale): string
 function generalMeetingMessage(locale: Locale): string {
   switch (locale) {
     case "ar":
-      return "مرحباً! أرغب في حجز اجتماع تعارفي مجاني لمدة ٣٠ دقيقة لمناقشة خدماتك.";
+      return "مرحباً! أبغى أحجز مكالمة تعارف مجانية ٣٠ دقيقة نتكلم فيها عن خدماتك.";
     case "id":
       return "Halo! Saya ingin memesan sesi perkenalan gratis 30 menit untuk membahas layanan Anda.";
     default:
