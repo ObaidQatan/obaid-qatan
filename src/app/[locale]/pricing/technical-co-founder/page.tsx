@@ -8,7 +8,7 @@ import { ServiceJsonLd, serviceAlternates, siteBaseUrl } from "@/lib/seo/service
 
 const descriptions: Record<string, string> = {
   en: "A paid technical partnership for founders who have a product vision and need an experienced technical partner to plan, architect, lead, and deliver it, paid engagements with no equity arrangement.",
-  ar: "شراكة تقنية مدفوعة للمؤسسين أصحاب الرؤية الذين يحتاجون شريكًا تقنيًا خبيرًا للتخطيط والتصميم والقيادة والتسليم, التزامات مدفوعة دون أي ترتيب للأسهم أو الملكية.",
+  ar: "شراكة تقنية مدفوعة للمؤسسين أصحاب الرؤية الذين يحتاجون شريكًا تقنيًا خبيرًا للتخطيط والتصميم والقيادة والتسليم، التزامات مدفوعة دون أي ترتيب للأسهم أو الملكية.",
   id: "Kemitraan teknis berbayar untuk pendiri yang memiliki visi produk dan membutuhkan mitra teknis berpengalaman untuk merencanakan, merancang, memimpin, dan menyelesaikannya, keterlibatan berbayar tanpa pengaturan ekuitas.",
 };
 

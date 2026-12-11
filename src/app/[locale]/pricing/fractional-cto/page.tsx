@@ -8,7 +8,7 @@ import { ServiceJsonLd, serviceAlternates, siteBaseUrl } from "@/lib/seo/service
 
 const descriptions: Record<string, string> = {
   en: "Senior technical leadership on a monthly retainer: architecture decisions, developer guidance, risk prioritization, and delivery oversight, without hiring a full-time CTO.",
-  ar: "قيادة تقنية خبيرة باستحقاق شهري: قرارات معمارية، توجيه المطورين، ترتيب المخاطر، وإشراف على التسليم, دون توظيف مدير تقني بدوام كامل.",
+  ar: "قيادة تقنية خبيرة باستحقاق شهري: قرارات معمارية، توجيه المطورين، ترتيب المخاطر، وإشراف على التسليم، دون توظيف مدير تقني بدوام كامل.",
   id: "Kepemimpinan teknis senior dengan retainer bulanan: keputusan arsitektur, pembinaan developer, prioritas risiko, dan pengawasan pengiriman, tanpa merekrut CTO penuh waktu.",
 };
 

@@ -8,7 +8,7 @@ import { ServiceJsonLd, serviceAlternates, siteBaseUrl } from "@/lib/seo/service
 
 const descriptions: Record<string, string> = {
   en: "Assessment and phased modernization of existing software: outdated code, difficult integrations, and careful data migration, scoped to your actual system and business needs.",
-  ar: "تقييم وتحديث مرحلي للبرمجيات القديمة: شيفرة قديمة، تكاملات صعبة، وترحيل بيانات دقيق, بنطاق يناسب نظامك الفعلي واحتياجات عملك.",
+  ar: "تقييم وتحديث مرحلي للبرمجيات القديمة: شيفرة قديمة، تكاملات صعبة، وترحيل بيانات دقيق، بنطاق يناسب نظامك الفعلي واحتياجات عملك.",
   id: "Penilaian dan modernisasi bertahap perangkat lunak yang ada: kode usang, integrasi sulit, dan migrasi data yang hati-hati, sesuai dengan sistem Anda yang sebenarnya dan kebutuhan bisnis.",
 };
 

@@ -34,14 +34,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.9,
     },
-    ...(["en", "ar", "id"] as const)
-      .filter((locale) => locale !== "en")
-      .map((locale) => ({
-        url: `${base}/${locale}/services`,
-        lastModified: now,
-        changeFrequency: "monthly" as const,
-        priority: 0.9,
-      })),
+    ...(["en", "ar", "id"] as const).map((locale) => ({
+      url: `${base}/${locale}/services`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    })),
     ...serviceSlugs.map((slug) => ({
       url: `${base}/pricing/${slug}`,
       lastModified: now,

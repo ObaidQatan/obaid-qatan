@@ -199,7 +199,7 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
       ],
     },
     responsibilities: {
-      heading: "ما أتولاه, وما يبقى معك",
+      heading: "ما أتولاه، وما يبقى معك",
       includedHeading: "ضمن النطاق",
       included: [
         "قرارات المعمارية والتقنيات",
