@@ -22,7 +22,7 @@ const slugs = [
 
 const intro: Record<Locale, string> = {
   en: "Services offered by Eng. Obaid Qatan: AI Code Rescue, AI Development Supervision, Fractional CTO, Technical Co-founder, Legacy Software Modernization, Managed Cloud Operations, and Support and Maintenance. Below is a condensed overview of each service, who it is for, pricing tiers, and frequently asked questions, with links to the full service pages.",
-  ar: "الخدمات التي يقدمها المهندس عبيد قطن: إنقاذ الأكواد بالذكاء الاصطناعي، الإشراف على تطوير الذكاء الاصطناعي، المدير التقني الجزئي، الشريك التقني المؤسس، تحديث الأنظمة القديمة، العمليات السحابية المُدارة، والدعم والصيانة. فيما يلي ملخص سريع عن كل خدمة ولمن هي، وخطط الأسعار، والأسئلة الشائعة، مع روابط إلى الصفحات الكاملة.",
+  ar: "الخدمات التي يقدمها المهندس عبيد قطن: تصليح أكواد الذكاء الاصطناعي، الإشراف على تطوير الذكاء الاصطناعي، المدير التقني الجزئي، الشريك التقني المؤسس، تحديث الأنظمة القديمة، العمليات السحابية المُدارة، والدعم والصيانة. فيما يلي ملخص سريع عن كل خدمة ولمن هي، وخطط الأسعار، والأسئلة الشائعة، مع روابط إلى الصفحات الكاملة.",
   id: "Layanan yang ditawarkan oleh Eng. Obaid Qatan: AI Code Rescue, AI Development Supervision, Fractional CTO, Technical Co-founder, Legacy Software Modernization, Managed Cloud Operations, dan Support and Maintenance. Berikut ringkasan setiap layanan, untuk siapa layanan ini, tingkat harga, dan pertanyaan yang sering diajukan, dengan tautan ke halaman layanan lengkap.",
 };
 

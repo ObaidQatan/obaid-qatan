@@ -223,13 +223,13 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
 
   ar: {
     cta: {
-      serviceName: "إنقاذ الأكواد بالذكاء الاصطناعي",
+      serviceName: "تصليح أكواد الذكاء الاصطناعي",
       buttonLabel: "احجز مكالمة تعارف مجانية ٣٠ دقيقة",
       smallPrint: sharedSmallPrint.ar,
       afterPayment: sharedAfterPayment.ar,
     },
     hero: {
-      title: "إنقاذ الأكواد بالذكاء الاصطناعي (AI Code Rescue)",
+      title: "تصليح أكواد الذكاء الاصطناعي (AI Code Rescue)",
       subtitle:
         "تطبيقك اللي بنيته بالذكاء الاصطناعي واعد، بس الأخطاء وتقطيع الأداء ومخاوف الحماية والأكواد المبعكرة خلّتك متردد تنزله. أول خطوة: تقييم تقني مدفوع يعطيك تقرير واضح بالنتائج وأولويات الإصلاح. بعدها، إذا وافقت، نشتغل عقد منفصل للإصلاح وتجهيز التطبيق للنشر.",
     },

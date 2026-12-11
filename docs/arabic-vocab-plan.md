@@ -12,14 +12,14 @@ Tone: friendly Saudi business Arabic (عامية مفهومة مع لمسة سع
    Banned formal words: ترغب، ترغبين، لديك، لديكم، يجب، يتعين، حالياً، في الوقت الراهن، وذلك، الذي/التي used heavily (use اللي), حيث، ضمن، عبر (use عن طريق).
    Use "اللي" instead of "التي/الذي". Use "إنه" plainly.
 5. Keep the established Arabic service names consistent across ALL files:
-   - AI Code Rescue → إنقاذ الأكواد بالذكاء الاصطناعي
+   - AI Code Rescue → تصليح أكواد الذكاء الاصطناعي
    - AI Development Supervision → الإشراف على تطوير الذكاء الاصطناعي
    - Fractional CTO → المدير التقني الجزئي
    - Technical Co-founder → الشريك التقني المؤسس
    - Legacy Software Modernization → تحديث الأنظمة القديمة
    - Managed Cloud Operations → إدارة السيرفرات والسحابة
    - Support & Maintenance → الدعم والصيانة
-   When a service is first mentioned, keep the English name in parentheses, e.g. إنقاذ الأكواد بالذكاء الاصطناعي (AI Code Rescue).
+   When a service is first mentioned, keep the English name in parentheses, e.g. تصليح أكواد الذكاء الاصطناعي (AI Code Rescue).
 6. Preserve markdown link syntax exactly: [النص](/pricing/slug). Only translate the label, never the URL.
 7. Keep "الذكاء الاصطناعي" as-is everywhere.
 8. Prices, plan names, and brand names stay as-is.
