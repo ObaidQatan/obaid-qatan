@@ -23,22 +23,10 @@ const services: {
   icon: LucideIcon;
 }[] = [
   {
-    slug: "mco",
-    nameKey: "managedCloudOperations",
-    descKey: "servicesCard.mco",
-    icon: Cloud,
-  },
-  {
-    slug: "sam",
-    nameKey: "supportAndMaintenance",
-    descKey: "servicesCard.sam",
-    icon: Wrench,
-  },
-  {
-    slug: "fractional-cto",
-    nameKey: "fractionalCto",
-    descKey: "servicesCard.fractionalCto",
-    icon: Briefcase,
+    slug: "ai-code-rescue",
+    nameKey: "aiCodeRescue",
+    descKey: "servicesCard.aiCodeRescue",
+    icon: LifeBuoy,
   },
   {
     slug: "ai-development-supervision",
@@ -47,10 +35,10 @@ const services: {
     icon: Bot,
   },
   {
-    slug: "ai-code-rescue",
-    nameKey: "aiCodeRescue",
-    descKey: "servicesCard.aiCodeRescue",
-    icon: LifeBuoy,
+    slug: "fractional-cto",
+    nameKey: "fractionalCto",
+    descKey: "servicesCard.fractionalCto",
+    icon: Briefcase,
   },
   {
     slug: "technical-co-founder",
@@ -63,6 +51,18 @@ const services: {
     nameKey: "legacySoftwareModernization",
     descKey: "servicesCard.legacySoftwareModernization",
     icon: RefreshCcw,
+  },
+  {
+    slug: "mco",
+    nameKey: "managedCloudOperations",
+    descKey: "servicesCard.mco",
+    icon: Cloud,
+  },
+  {
+    slug: "sam",
+    nameKey: "supportAndMaintenance",
+    descKey: "servicesCard.sam",
+    icon: Wrench,
   },
 ];
 

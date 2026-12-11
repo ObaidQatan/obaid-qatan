@@ -74,7 +74,7 @@ For your convenience, payment options include:
 
 - **Bank Wire Transfer** (for direct bank-to-bank payments)
 - **Mostaql** (for clients using the platform; subject to its terms)
-- **Merchant of Record** (credit cards, PayPal, Apple Pay, and more — powered by a trusted global payment processor)
+- **Merchant of Record** (credit cards, PayPal, Apple Pay, and more, powered by a trusted global payment processor)
 
 All payments are final and non-refundable once a milestone is completed, as per the Contract.
 
@@ -119,7 +119,7 @@ For payments made outside of Gumroad (e.g., bank transfers or Mostaql), standard
 ## **5. Intellectual Property (IP)**
 
 - All source code, design assets, documentation, and IP developed during the project are the **exclusive property of the Client** upon **full payment** of all amounts due.
-- The Developer retains the right to use **anonymized, non-proprietary components** (e.g., code patterns, UI elements) for portfolio, educational, or future development purposes — provided:
+- The Developer retains the right to use **anonymized, non-proprietary components** (e.g., code patterns, UI elements) for portfolio, educational, or future development purposes, provided:
   - No Client branding or sensitive data is disclosed.
   - The reuse does not replicate the Client’s product.
   - This can be overridden in case of a mutually agreed contract.

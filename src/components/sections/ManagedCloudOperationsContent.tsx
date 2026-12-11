@@ -4,11 +4,11 @@ const content: Record<"en" | "ar" | "id", string> = {
   en: `
 # Managed Cloud Operations
 
-Keep your application running smoothly with fully managed deployment, infrastructure oversight, and performance optimization — so you can focus on your business.
+Keep your application running smoothly with fully managed deployment, infrastructure oversight, and performance optimization, so you can focus on your business.
 
 I handle the full lifecycle of your app’s environment, from secure setup to ongoing monitoring, backups, and scalability. No technical skills required.
 
-All plans include proactive maintenance, security hardening, and expert DevOps management — hosted on trusted cloud platforms under my supervision.
+All plans include proactive maintenance, security hardening, and expert DevOps management, hosted on trusted cloud platforms under my supervision.
 
 The service can be purchased by clicking [here](https://qatan.gumroad.com/l/mco) -or by contacting me at [ogaten27@gmail.com](mailto:ogaten27@gmail.com).
 
@@ -92,11 +92,11 @@ For enterprise-grade applications requiring dedicated oversight and rapid respon
   ar: `
 # الإدارة السحابية
 
-حافظ على تشغيل تطبيقك بسلاسة مع نشر مُدار بالكامل، وإشراف على البنية التحتية، وتحسين الأداء — لتتمكن أنت من التركيز على عملك.
+حافظ على تشغيل تطبيقك بسلاسة مع نشر مُدار بالكامل، وإشراف على البنية التحتية، وتحسين الأداء, لتتمكن أنت من التركيز على عملك.
 
 أنا أتولى دورة حياة بيئة تطبيقك بالكامل، بدءاً من الإعداد الآمن وحتى المراقبة المستمرة، والنسخ الاحتياطي، والقابلية للتوسع. ولا يُشترط أي مهارات تقنية من جانبك.
 
-تشمل جميع الباقات الصيانة الاستباقية، وتقوية الأمان، وإدارة خبراء ديفأوبس — مع الاستضافة على منصات سحابية موثوقة تحت إشرافي.
+تشمل جميع الباقات الصيانة الاستباقية، وتقوية الأمان، وإدارة خبراء ديفأوبس, مع الاستضافة على منصات سحابية موثوقة تحت إشرافي.
 
 يمكنك شراء الخطة من خلال الضغط [هنا](https://qatan.gumroad.com/l/mco) - أو التواصل معي على [ogaten27@gmail.com](mailto:ogaten27@gmail.com).
 
@@ -177,11 +177,11 @@ For enterprise-grade applications requiring dedicated oversight and rapid respon
   id: `
 # Operasi Cloud Terkelola
 
-Jaga aplikasi Anda berjalan lancar dengan penyebaran penuh, pengawasan infrastruktur, dan optimalisasi kinerja — sehingga Anda bisa fokus pada bisnis Anda.
+Jaga aplikasi Anda berjalan lancar dengan penyebaran penuh, pengawasan infrastruktur, dan optimalisasi kinerja, sehingga Anda bisa fokus pada bisnis Anda.
 
 Saya mengelola seluruh siklus hidup lingkungan aplikasi Anda, mulai dari pengaturan yang aman hingga pemantauan berkelanjutan, pencadangan, dan skalabilitas. Tidak diperlukan keahlian teknis.
 
-Semua paket mencakup pemeliharaan proaktif, pengamanan sistem, dan manajemen DevOps oleh ahli — dihosting di platform cloud terpercaya di bawah pengawasan saya.
+Semua paket mencakup pemeliharaan proaktif, pengamanan sistem, dan manajemen DevOps oleh ahli, dihosting di platform cloud terpercaya di bawah pengawasan saya.
 
 Layanan ini dapat dibeli dengan mengklik [di sini](https://qatan.gumroad.com/l/mco) -atau dengan menghubungi saya di [ogaten27@gmail.com](mailto:ogaten27@gmail.com).
 

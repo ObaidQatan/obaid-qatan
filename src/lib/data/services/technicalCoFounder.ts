@@ -12,7 +12,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
     hero: {
       title: "Technical Co-founder",
       subtitle:
-        "You know what you want to build, but you need an experienced technical partner to turn the idea into a real product and lead its technical execution. This is a paid technical partnership: clear scope, clear responsibilities, and a monthly engagement you control — with no equity arrangement and no unpaid work.",
+        "You know what you want to build, but you need an experienced technical partner to turn the idea into a real product and lead its technical execution. This is a paid technical partnership: clear scope, clear responsibilities, and a monthly engagement you control, with no equity arrangement and no unpaid work.",
     },
     whoFor: {
       heading: "Who this is for",
@@ -21,6 +21,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         "You have started building, but there is no experienced engineer making the technical decisions.",
         "You need someone to own architecture, execution, and developer coordination so you can focus on the business.",
         "You want senior technical involvement without hiring a full-time CTO or technical lead.",
+        "If you already have a strong technical team and only need guidance rather than hands-on leadership, the Fractional CTO or AI Development Supervision service fits better.",
       ],
     },
     whatToExpect: {
@@ -41,7 +42,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
       ],
     },
     responsibilities: {
-      heading: "What I can own — and what remains yours",
+      heading: "What I can own, and what remains yours",
       partnerHeading: "What the technical partner owns",
       partner: [
         "Technical roadmap, architecture, and technology choices",
@@ -133,7 +134,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         },
         {
           q: "Are you becoming a legal co-founder of my company?",
-          a: "No. The name describes the role — a technical partner with founder-level involvement in the product — not a legal company position. Your company, its ownership, and its legal structure remain entirely yours.",
+          a: "No. The name describes the role, a technical partner with founder-level involvement in the product, not a legal company position. Your company, its ownership, and its legal structure remain entirely yours.",
         },
         {
           q: "What does the free meeting include?",
@@ -141,7 +142,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         },
         {
           q: "How is payment structured?",
-          a: "Payment terms are agreed in writing before work starts — typically monthly retainer payments for ongoing partnerships, or milestone-based payments for project work. You always receive the proposed scope, timeline, and final price before deciding to proceed.",
+          a: "Payment terms are agreed in writing before work starts, typically monthly retainer payments for ongoing partnerships, or milestone-based payments for project work. You always receive the proposed scope, timeline, and final price before deciding to proceed.",
         },
         {
           q: "Can I change the level of involvement later?",
@@ -160,7 +161,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
     hero: {
       title: "شريك تقني مؤسس",
       subtitle:
-        "تعرف ما تريد بناءه، لكنك تحتاج شريكًا تقنيًا ذو خبرة ليحوّل الفكرة إلى منتج حقيقي ويقود تنفيذها التقني. هذه شراكة تقنية مدفوعة: نطاق واضح، ومسؤوليات واضحة، والتزام شهري تتحكم به — دون أي ترتيب للأسهم أو ملكية، ودون أي عمل غير مدفوع.",
+        "تعرف ما تريد بناءه، لكنك تحتاج شريكًا تقنيًا ذو خبرة ليحوّل الفكرة إلى منتج حقيقي ويقود تنفيذها التقني. هذه شراكة تقنية مدفوعة: نطاق واضح، ومسؤوليات واضحة، والتزام شهري تتحكم به, دون أي ترتيب للأسهم أو ملكية، ودون أي عمل غير مدفوع.",
     },
     whoFor: {
       heading: "لمن هذه الخدمة",
@@ -169,6 +170,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         "بدأت البناء، لكن لا يوجد مهندس خبير يتخذ القرارات التقنية.",
         "تحتاج من يتولى المعمارية والتنفيذ وتنسيق المطورين لتتفرغ أنت للعمل التجاري.",
         "تريد مشاركة تقنية بمستوى خبير دون توظيف مدير تقني بدوام كامل.",
+        "إذا كان لديك فريق تقني قوي بالفعل وتحتاج إلى توجيه فقط لا قيادة عملية، فخدمة المدير التقني الجزئي (Fractional CTO) أو خدمة الإشراف على تطوير الذكاء الاصطناعي (AI Development Supervision) هي الأنسب.",
       ],
     },
     whatToExpect: {
@@ -189,7 +191,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
       ],
     },
     responsibilities: {
-      heading: "ما يمكنني توليه — وما يبقى مسؤوليتك",
+      heading: "ما يمكنني توليه, وما يبقى مسؤوليتك",
       partnerHeading: "ما يتولاه الشريك التقني",
       partner: [
         "الخارطة التقنية والمعمارية واختيارات التقنية",
@@ -281,7 +283,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         },
         {
           q: "هل ستصبح شريكًا قانونيًا مؤسسًا في شركتي؟",
-          a: "لا. الاسم يصف الدور — شريك تقني بمشاركة بمستوى المؤسسين في المنتج — وليس منصبًا قانونيًا في الشركة. شركتك وملكيتها وهيكلها القانوني تبقى كلها لك بالكامل.",
+          a: "لا. الاسم يصف الدور, شريك تقني بمشاركة بمستوى المؤسسين في المنتج, وليس منصبًا قانونيًا في الشركة. شركتك وملكيتها وهيكلها القانوني تبقى كلها لك بالكامل.",
         },
         {
           q: "ماذا يشمل الاجتماع المجاني؟",
@@ -289,7 +291,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         },
         {
           q: "كيف يتم هيكلة الدفع؟",
-          a: "تُتفق شروط الدفع كتابيًا قبل بدء العمل — عادة مدفوعات شهرية للشراكات المستمرة، أو مدفوعات مبنية على المراحل لعمل المشاريع. تتلقى دائمًا النطاق المقترح والجدول الزمني والسعر النهائي قبل اتخاذ قرار المتابعة.",
+          a: "تُتفق شروط الدفع كتابيًا قبل بدء العمل, عادة مدفوعات شهرية للشراكات المستمرة، أو مدفوعات مبنية على المراحل لعمل المشاريع. تتلقى دائمًا النطاق المقترح والجدول الزمني والسعر النهائي قبل اتخاذ قرار المتابعة.",
         },
         {
           q: "هل يمكنني تغيير مستوى المشاركة لاحقًا؟",
@@ -308,7 +310,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
     hero: {
       title: "Co-founder Teknis",
       subtitle:
-        "Anda tahu apa yang ingin dibangun, tetapi Anda membutuhkan mitra teknis berpengalaman untuk mengubah ide menjadi produk nyata dan memimpin eksekusi teknisnya. Ini adalah kemitraan teknis berbayar: ruang lingkup jelas, tanggung jawab jelas, dan keterlibatan bulanan yang Anda kendalikan — tanpa pengaturan ekuitas dan tanpa pekerjaan tanpa bayaran.",
+        "Anda tahu apa yang ingin dibangun, tetapi Anda membutuhkan mitra teknis berpengalaman untuk mengubah ide menjadi produk nyata dan memimpin eksekusi teknisnya. Ini adalah kemitraan teknis berbayar: ruang lingkup jelas, tanggung jawab jelas, dan keterlibatan bulanan yang Anda kendalikan, tanpa pengaturan ekuitas dan tanpa pekerjaan tanpa bayaran.",
     },
     whoFor: {
       heading: "Untuk siapa layanan ini",
@@ -317,6 +319,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         "Anda sudah mulai membangun, tetapi tidak ada engineer berpengalaman yang mengambil keputusan teknis.",
         "Anda membutuhkan seseorang yang mengelola arsitektur, eksekusi, dan koordinasi developer agar Anda bisa fokus pada bisnis.",
         "Anda menginginkan keterlibatan teknis senior tanpa merekrut CTO atau technical lead penuh waktu.",
+        "Jika Anda sudah punya tim teknis yang kuat dan hanya butuh panduan, bukan kepemimpinan langsung, layanan Fractional CTO atau AI Development Supervision lebih sesuai.",
       ],
     },
     whatToExpect: {
@@ -337,7 +340,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
       ],
     },
     responsibilities: {
-      heading: "Apa yang bisa saya ambil alih — dan apa yang tetap menjadi milik Anda",
+      heading: "Apa yang bisa saya ambil alih, dan apa yang tetap menjadi milik Anda",
       partnerHeading: "Yang diambil alih mitra teknis",
       partner: [
         "Peta jalan teknis, arsitektur, dan pilihan teknologi",
@@ -429,7 +432,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         },
         {
           q: "Apakah Anda akan menjadi co-founder hukum perusahaan saya?",
-          a: "Tidak. Nama ini menggambarkan peran — mitra teknis dengan keterlibatan setara pendiri dalam produk — bukan posisi hukum dalam perusahaan. Perusahaan, kepemilikannya, dan struktur hukumnya tetap sepenuhnya milik Anda.",
+          a: "Tidak. Nama ini menggambarkan peran, mitra teknis dengan keterlibatan setara pendiri dalam produk, bukan posisi hukum dalam perusahaan. Perusahaan, kepemilikannya, dan struktur hukumnya tetap sepenuhnya milik Anda.",
         },
         {
           q: "Apa yang termasuk dalam pertemuan gratis?",
@@ -437,7 +440,7 @@ export const technicalCoFounderContent: L10n<PartnershipContent> = {
         },
         {
           q: "Bagaimana struktur pembayarannya?",
-          a: "Ketentuan pembayaran disepakati secara tertulis sebelum pekerjaan dimulai — biasanya pembayaran retainer bulanan untuk kemitraan berkelanjutan, atau pembayaran berbasis tonggak untuk pekerjaan proyek. Anda selalu menerima ruang lingkup yang diusulkan, jadwal, dan harga akhir sebelum memutuskan untuk melanjutkan.",
+          a: "Ketentuan pembayaran disepakati secara tertulis sebelum pekerjaan dimulai, biasanya pembayaran retainer bulanan untuk kemitraan berkelanjutan, atau pembayaran berbasis tonggak untuk pekerjaan proyek. Anda selalu menerima ruang lingkup yang diusulkan, jadwal, dan harga akhir sebelum memutuskan untuk melanjutkan.",
         },
         {
           q: "Bisakah saya mengubah tingkat keterlibatan nanti?",

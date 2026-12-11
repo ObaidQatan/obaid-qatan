@@ -12,7 +12,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
     hero: {
       title: "Legacy Software Modernization",
       subtitle:
-        "Your existing software still runs, but changes are slow, maintenance is expensive, integrations are difficult, and you are worried about what happens as the business grows. I assess your current system, build a practical modernization plan, and carry out the work in tested phases — scoped to the actual system and your business needs.",
+        "Your existing software still runs, but changes are slow, maintenance is expensive, integrations are difficult, and you are worried about what happens as the business grows. I assess your current system, build a practical modernization plan, and carry out the work in tested phases, scoped to the actual system and your business needs.",
     },
     warningSigns: {
       heading: "Warning signs you may recognize",
@@ -23,6 +23,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
         "Only one or two people really understand how the system works.",
         "You avoid updating parts of the system because you are afraid something will break.",
         "You are worried the system will not keep up as the business grows.",
+        "If the real problem is an unfinished or broken new build rather than an old system, the AI Code Rescue service is the better fit.",
       ],
     },
     whatAddressed: {
@@ -40,11 +41,11 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
       heading: "What to expect",
       paragraphs: [
         "The work starts with an assessment of your existing system: its architecture, code quality, integrations, data, and the risks of changing it. From that, you receive a modernization plan that lays out the phases, what each phase delivers, and what it is expected to cost.",
-        "The plan is then implemented in phases, so your system keeps working while it improves. Each phase is tested before it is handed over, and the final estimate is confirmed after the free 30-minute meeting and any needed technical discovery — because the real scope depends on your actual system, not a generic template.",
+        "The plan is then implemented in phases, so your system keeps working while it improves. Each phase is tested before it is handed over, and the final estimate is confirmed after the free 30-minute meeting and any needed technical discovery, because the real scope depends on your actual system, not a generic template.",
       ],
     },
     assessment: {
-      heading: "The assessment — what it covers",
+      heading: "The assessment: what it covers",
       paragraphs: [
         "The assessment reviews your existing architecture, code quality, integrations, data structures, migration requirements, testing coverage, and downtime constraints. It also looks at how the system is used day to day, so the modernization plan reflects real business needs rather than technical preferences alone.",
         "When it is done, you receive a written modernization plan with recommended phases, priorities, expected effort, and a practical migration approach for your data and integrations. The depth of the assessment scales with the size and complexity of your system.",
@@ -76,7 +77,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
         {
           title: "Testing",
           description:
-            "Each phase is tested — including regression checks — before it goes live, so modernized parts behave correctly and old behavior is preserved where needed.",
+            "Each phase is tested, including regression checks, before it goes live, so modernized parts behave correctly and old behavior is preserved where needed.",
         },
         {
           title: "Handover",
@@ -168,7 +169,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
       items: [
         {
           q: "Does the lowest price include a complete migration of my system?",
-          a: "No. The brackets are planning estimates. The smallest tier covers a focused component. A complete system migration depends on your architecture, data, and integrations, and is scoped honestly after assessment — the lowest price is not a promise of a full migration.",
+          a: "No. The brackets are planning estimates. The smallest tier covers a focused component. A complete system migration depends on your architecture, data, and integrations, and is scoped honestly after assessment, the lowest price is not a promise of a full migration.",
         },
         {
           q: "How is the final price decided?",
@@ -204,7 +205,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
     hero: {
       title: "تحديث البرمجيات القديمة (Legacy Software Modernization)",
       subtitle:
-        "نظامك الحالي لا يزال يعمل، لكن التعديلات بطيئة والصيانة مكلفة والتكامل مع الأدوات الجديدة صعب، وتقلق مما سيحدث مع نمو النشاط. أقيّم نظامك الحالي، وأضع خطة تحديث عملية، وأنفذ العمل على مراحل مختبرة — بنطاق يناسب النظام الفعلي واحتياجات عملك.",
+        "نظامك الحالي لا يزال يعمل، لكن التعديلات بطيئة والصيانة مكلفة والتكامل مع الأدوات الجديدة صعب، وتقلق مما سيحدث مع نمو النشاط. أقيّم نظامك الحالي، وأضع خطة تحديث عملية، وأنفذ العمل على مراحل مختبرة, بنطاق يناسب النظام الفعلي واحتياجات عملك.",
     },
     warningSigns: {
       heading: "علامات قد تلاحظها",
@@ -215,6 +216,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
         "شخص أو شخصان فقط يفهمان فعلاً كيف يعمل النظام.",
         "تتجنب تحديث أجزاء من النظام خوفاً من تعطل شيء ما.",
         "تقلق من أن النظام لن يواكب نمو النشاط.",
+        "إذا كانت المشكلة الحقيقية بناءً جديداً غير مكتمل أو معطلاً وليس نظاماً قديماً، فخدمة إنقاذ الشيفرة بالذكاء الاصطناعي (AI Code Rescue) هي الأنسب.",
       ],
     },
     whatAddressed: {
@@ -232,11 +234,11 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
       heading: "ماذا تتوقع",
       paragraphs: [
         "يبدأ العمل بتقييم نظامك الحالي: معماريته، وجودة شيفرته، وتكاملاته، وبياناته، ومخاطر تعديله. ومنه تستلم خطة تحديث تحدد المراحل وما تقدمه كل مرحلة وتكلفتها المتوقعة.",
-        "ثم تُنفذ الخطة على مراحل، فيبقى نظامك يعمل أثناء تحسّنه. كل مرحلة تُختبر قبل تسليمها، ويُؤكد التقدير النهائي بعد الاجتماع التعريفي المجاني لمدة ٣٠ دقيقة وأي دراسة تقنية لاحقة — لأن النطاق الحقيقي يعتمد على نظامك الفعلي، لا على قالب عام.",
+        "ثم تُنفذ الخطة على مراحل، فيبقى نظامك يعمل أثناء تحسّنه. كل مرحلة تُختبر قبل تسليمها، ويُؤكد التقدير النهائي بعد الاجتماع التعريفي المجاني لمدة ٣٠ دقيقة وأي دراسة تقنية لاحقة, لأن النطاق الحقيقي يعتمد على نظامك الفعلي، لا على قالب عام.",
       ],
     },
     assessment: {
-      heading: "التقييم — ماذا يشمل",
+      heading: "التقييم, ماذا يشمل",
       paragraphs: [
         "يراجع التقييم معماريتك الحالية وجودة الشيفرة والتكاملات وهياكل البيانات ومتطلبات الترحيل وتغطية الاختبارات وقيود التوقف عن العمل. كما ينظر إلى طريقة استخدام النظام يومياً، لتعكس خطة التحديث احتياجات العمل الحقيقية لا التفضيلات التقنية وحدها.",
         "عند الانتهاء، تستلم خطة تحديث مكتوبة تتضمن المراحل المقترحة والأولويات والجهد المتوقع ونهجاً عملياً لترحيل بياناتك وتكاملاتك. وعمق التقييم يتناسب مع حجم النظام وتعقيده.",
@@ -268,7 +270,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
         {
           title: "الاختبار",
           description:
-            "تُختبر كل مرحلة — بما فيها فحوص الانحدار — قبل إطلاقها، لتعمل الأجزاء المحدثة بشكل صحيح ويُحافظ على السلوك القديم حيث يلزم.",
+            "تُختبر كل مرحلة, بما فيها فحوص الانحدار, قبل إطلاقها، لتعمل الأجزاء المحدثة بشكل صحيح ويُحافظ على السلوك القديم حيث يلزم.",
         },
         {
           title: "التسليم",
@@ -360,7 +362,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
       items: [
         {
           q: "هل يشمل أدنى سعر ترحيلاً كاملاً لنظامي؟",
-          a: "لا. الفئات تقديرات تخطيطية. الفئة الأصغر تغطي مكوّناً مركّزاً. أما الترحيل الكامل للنظام فيعتمد على معماريتك وبياناتك وتكاملاتك، ويُحدد نطاقه بصدق بعد التقييم — أدنى سعر ليس وعداً بترحيل كامل.",
+          a: "لا. الفئات تقديرات تخطيطية. الفئة الأصغر تغطي مكوّناً مركّزاً. أما الترحيل الكامل للنظام فيعتمد على معماريتك وبياناتك وتكاملاتك، ويُحدد نطاقه بصدق بعد التقييم, أدنى سعر ليس وعداً بترحيل كامل.",
         },
         {
           q: "كيف يُحدد السعر النهائي؟",
@@ -396,7 +398,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
     hero: {
       title: "Modernisasi Perangkat Lunak Lama",
       subtitle:
-        "Perangkat lunak Anda masih berjalan, tetapi perubahan lambat, pemeliharaan mahal, integrasi sulit, dan Anda khawatir tentang masa depannya saat bisnis berkembang. Saya menilai sistem Anda yang ada, menyusun rencana modernisasi yang praktis, dan menjalankan pekerjaan dalam fase teruji — sesuai dengan sistem yang sebenarnya dan kebutuhan bisnis Anda.",
+        "Perangkat lunak Anda masih berjalan, tetapi perubahan lambat, pemeliharaan mahal, integrasi sulit, dan Anda khawatir tentang masa depannya saat bisnis berkembang. Saya menilai sistem Anda yang ada, menyusun rencana modernisasi yang praktis, dan menjalankan pekerjaan dalam fase teruji, sesuai dengan sistem yang sebenarnya dan kebutuhan bisnis Anda.",
     },
     warningSigns: {
       heading: "Tanda-tanda yang mungkin Anda kenali",
@@ -407,6 +409,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
         "Hanya satu atau dua orang yang benar-benar memahami cara kerja sistem.",
         "Anda menghindari memperbarui bagian sistem karena takut sesuatu akan rusak.",
         "Anda khawatir sistem tidak akan mengikuti pertumbuhan bisnis.",
+        "Jika masalah sebenarnya adalah pembangunan baru yang belum selesai atau rusak, bukan sistem lama, layanan AI Code Rescue lebih sesuai.",
       ],
     },
     whatAddressed: {
@@ -424,11 +427,11 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
       heading: "Apa yang bisa Anda harapkan",
       paragraphs: [
         "Pekerjaan dimulai dengan penilaian sistem Anda yang ada: arsitekturnya, kualitas kodenya, integrasinya, datanya, dan risiko mengubahnya. Dari situ Anda menerima rencana modernisasi yang menjelaskan fase-fasenya, apa yang dihasilkan setiap fase, dan perkiraan biayanya.",
-        "Rencana kemudian dilaksanakan secara bertahap, sehingga sistem Anda tetap berjalan sambil membaik. Setiap fase diuji sebelum diserahkan, dan estimasi akhir dikonfirmasi setelah pertemuan gratis 30 menit dan penemuan teknis tambahan bila diperlukan — karena ruang lingkup yang sebenarnya bergantung pada sistem Anda, bukan templat umum.",
+        "Rencana kemudian dilaksanakan secara bertahap, sehingga sistem Anda tetap berjalan sambil membaik. Setiap fase diuji sebelum diserahkan, dan estimasi akhir dikonfirmasi setelah pertemuan gratis 30 menit dan penemuan teknis tambahan bila diperlukan, karena ruang lingkup yang sebenarnya bergantung pada sistem Anda, bukan templat umum.",
       ],
     },
     assessment: {
-      heading: "Penilaian — apa yang dicakup",
+      heading: "Penilaian: apa yang dicakup",
       paragraphs: [
         "Penilaian meninjau arsitektur Anda saat ini, kualitas kode, integrasi, struktur data, persyaratan migrasi, cakupan pengujian, dan batasan downtime. Penilaian juga melihat cara sistem digunakan sehari-hari, agar rencana modernisasi mencerminkan kebutuhan bisnis nyata, bukan hanya preferensi teknis.",
         "Setelah selesai, Anda menerima rencana modernisasi tertulis dengan fase yang direkomendasikan, prioritas, upaya yang diharapkan, dan pendekatan migrasi yang praktis untuk data dan integrasi Anda. Kedalaman penilaian mengikuti ukuran dan kompleksitas sistem Anda.",
@@ -460,7 +463,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
         {
           title: "Pengujian",
           description:
-            "Setiap fase diuji — termasuk pengujian regresi — sebelum tayang, agar bagian yang dimodernisasi berfungsi dengan benar dan perilaku lama dipertahankan bila diperlukan.",
+            "Setiap fase diuji, termasuk pengujian regresi, sebelum tayang, agar bagian yang dimodernisasi berfungsi dengan benar dan perilaku lama dipertahankan bila diperlukan.",
         },
         {
           title: "Serah terima",
@@ -552,7 +555,7 @@ export const legacyModernizationContent: L10n<ProjectContent> = {
       items: [
         {
           q: "Apakah harga terendah sudah termasuk migrasi lengkap sistem saya?",
-          a: "Tidak. Bracket adalah estimasi perencanaan. Tier terkecil mencakup satu komponen terfokus. Migrasi sistem lengkap bergantung pada arsitektur, data, dan integrasi Anda, dan ruang lingkupnya ditentukan dengan jujur setelah penilaian — harga terendah bukan janji migrasi penuh.",
+          a: "Tidak. Bracket adalah estimasi perencanaan. Tier terkecil mencakup satu komponen terfokus. Migrasi sistem lengkap bergantung pada arsitektur, data, dan integrasi Anda, dan ruang lingkupnya ditentukan dengan jujur setelah penilaian, harga terendah bukan janji migrasi penuh.",
         },
         {
           q: "Bagaimana harga akhir ditentukan?",

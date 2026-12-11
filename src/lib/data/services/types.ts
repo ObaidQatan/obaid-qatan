@@ -20,7 +20,7 @@ export interface CtaContent {
   afterPayment: { heading: string; steps: string[] };
 }
 
-// Template A — Fractional CTO, AI Development Supervision
+// Template A - Fractional CTO, AI Development Supervision
 export interface RetainerContent {
   cta: CtaContent;
   hero: { title: string; subtitle: string };
@@ -45,7 +45,7 @@ export interface RetainerContent {
   faq: { heading: string; items: FaqItem[] };
 }
 
-// Template B — AI Code Rescue, Legacy Software Modernization
+// Template B - AI Code Rescue, Legacy Software Modernization
 export interface ProjectContent {
   cta: CtaContent;
   hero: { title: string; subtitle: string };
@@ -69,7 +69,7 @@ export interface ProjectContent {
   faq: { heading: string; items: FaqItem[] };
 }
 
-// Template C — Technical Co-founder
+// Template C - Technical Co-founder
 export interface PartnershipContent {
   cta: CtaContent;
   hero: { title: string; subtitle: string };

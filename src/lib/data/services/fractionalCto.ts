@@ -12,7 +12,7 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
     hero: {
       title: "Fractional CTO",
       subtitle:
-        "You need someone experienced to make technical decisions, guide your developers, and keep the product moving — but hiring a full-time CTO is too expensive or too early. Get senior technical leadership at an agreed monthly capacity.",
+        "You need someone experienced to make technical decisions, guide your developers, and keep the product moving, but hiring a full-time CTO is too expensive or too early. Get senior technical leadership at an agreed monthly capacity.",
     },
     whoFor: {
       heading: "Who this is for",
@@ -21,6 +21,9 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
         "You are a founder making technical decisions without an experienced engineer to check them.",
         "Your developers are capable, but they need direction, review, and priorities.",
         "You are scaling and need architecture and technology decisions made carefully.",
+        "You need to run technical interviews and evaluate candidates before hiring.",
+        "You want to make sure only genuinely skilled developers get hired.",
+        "If you do not have a development team yet, the Technical Co-founder service covers hands-on execution and leadership, and building a team can be scoped as part of the work.",
       ],
     },
     problem: {
@@ -40,7 +43,7 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
       ],
     },
     responsibilities: {
-      heading: "What I take care of — and what stays with you",
+      heading: "What I take care of, and what stays with you",
       includedHeading: "Included",
       included: [
         "Architecture and technology decisions",
@@ -174,6 +177,9 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
         "أنت مؤسس تتخذ قرارات تقنية دون مهندس خبير يراجعها معك.",
         "مطوروك أكفاء لكنهم يحتاجون إلى توجيه ومراجعة وأولويات.",
         "منتجك ينمو وتحتاج إلى قرارات معمارية وتقنية مدروسة.",
+        "تحتاج إلى إجراء مقابلات تقنية وتقييم المرشحين قبل التوظيف.",
+        "تريد التأكد من توظيف مطورين ماهرين فعلاً لا يدّعون الخبرة فقط.",
+        "إذا لم يكن لديك فريق تطوير بعد، فخدمة الشريك التقني المؤسس (Technical Co-founder) تغطي التنفيذ والقيادة العملية، ويمكن تحديد نطاق بناء الفريق ضمن العمل.",
       ],
     },
     problem: {
@@ -193,7 +199,7 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
       ],
     },
     responsibilities: {
-      heading: "ما أتولاه — وما يبقى معك",
+      heading: "ما أتولاه, وما يبقى معك",
       includedHeading: "ضمن النطاق",
       included: [
         "قرارات المعمارية والتقنيات",
@@ -318,7 +324,7 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
     hero: {
       title: "Fractional CTO",
       subtitle:
-        "Anda butuh orang berpengalaman untuk mengambil keputusan teknis, membimbing developer, dan menjaga produk tetap berjalan — tetapi merekrut CTO penuh waktu terlalu mahal atau terlalu dini. Dapatkan kepemimpinan teknis senior dengan kapasitas bulanan yang disepakati.",
+        "Anda butuh orang berpengalaman untuk mengambil keputusan teknis, membimbing developer, dan menjaga produk tetap berjalan, tetapi merekrut CTO penuh waktu terlalu mahal atau terlalu dini. Dapatkan kepemimpinan teknis senior dengan kapasitas bulanan yang disepakati.",
     },
     whoFor: {
       heading: "Untuk siapa layanan ini",
@@ -327,6 +333,9 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
         "Anda founder yang mengambil keputusan teknis tanpa engineer berpengalaman yang memeriksanya.",
         "Developer Anda mampu, tetapi butuh arahan, ulasan, dan prioritas.",
         "Produk Anda berkembang dan Anda butuh keputusan arsitektur dan teknologi yang matang.",
+        "Anda perlu melakukan wawancara teknis dan mengevaluasi kandidat sebelum merekrut.",
+        "Anda ingin memastikan hanya developer yang benar-benar terampil yang direkrut.",
+        "Jika Anda belum punya tim developer, layanan Technical Co-founder mencakup eksekusi dan kepemimpinan langsung, dan pembangunan tim dapat dijadikan bagian dari lingkup kerja.",
       ],
     },
     problem: {
@@ -346,7 +355,7 @@ export const fractionalCtoContent: L10n<RetainerContent> = {
       ],
     },
     responsibilities: {
-      heading: "Apa yang saya tangani — dan apa yang tetap menjadi tanggung jawab Anda",
+      heading: "Apa yang saya tangani, dan apa yang tetap menjadi tanggung jawab Anda",
       includedHeading: "Termasuk",
       included: [
         "Keputusan arsitektur dan teknologi",

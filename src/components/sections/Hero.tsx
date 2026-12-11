@@ -158,7 +158,9 @@ export function Hero() {
             className="flex flex-wrap gap-4"
           >
             {roles.map((role) => {
-              const base = t(role.key).replace("-", "").replace("⚉", "").trim();
+              const base = t(role.key)
+                .replace(/^[-⚉\s]+/, "")
+                .trim();
               const label = isPremium
                 ? base.replace(role.emoji, "").trim()
                 : base;
@@ -182,8 +184,7 @@ export function Hero() {
           >
             {features.map((feature) => {
               const base = t(feature.key)
-                .replace("-", "")
-                .replace("⚉", "")
+                .replace(/^[-⚉\s]+/, "")
                 .trim();
               const label = isPremium
                 ? base.replace(feature.emoji, "").trim()
@@ -271,7 +272,7 @@ export function Hero() {
               animate={{ rotateY: brand === "default" ? 0 : 180 }}
               transition={{ duration: 0.6, ease: "easeInOut" }}
             >
-              {/* Front wrapper — Premium */}
+              {/* Front wrapper - Premium */}
               <div
                 className={cn(
                   "absolute inset-0 rounded-full overflow-hidden shadow-2xl",
@@ -291,7 +292,7 @@ export function Hero() {
                 <AvatarGlare active={isHovered} />
               </div>
 
-              {/* Back wrapper — Legacy */}
+              {/* Back wrapper - Legacy */}
               <div
                 className={cn(
                   "absolute inset-0 rounded-full overflow-hidden shadow-2xl",

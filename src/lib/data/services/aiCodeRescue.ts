@@ -12,7 +12,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
     hero: {
       title: "AI Code Rescue",
       subtitle:
-        "Your AI-built app looks promising, but bugs, unreliable behavior, security concerns, or messy code make you nervous about launching it. First, a paid technical assessment with a clear findings report and repair priorities — then, if you approve, a separately scoped repair and production-readiness engagement.",
+        "Your AI-built app looks promising, but bugs, unreliable behavior, security concerns, or messy code make you nervous about launching it. First, a paid technical assessment with a clear findings report and repair priorities, then, if you approve, a separately scoped repair and production-readiness engagement.",
     },
     warningSigns: {
       heading: "Warning signs you may recognize",
@@ -23,6 +23,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
         "Every small change seems to break something else.",
         "Nobody on your team can confidently explain how the code fits together.",
         "You are worried about what happens when real users arrive.",
+        "If you have not started building yet but plan heavy AI-assisted development, the AI Development Supervision service fits better; if you need ongoing technical leadership, see the Fractional CTO service.",
       ],
     },
     whatAddressed: {
@@ -44,10 +45,10 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
       ],
     },
     assessment: {
-      heading: "The technical assessment — what it covers",
+      heading: "The technical assessment: what it covers",
       paragraphs: [
         "The assessment reviews your codebase, architecture, and current behavior. The depth of review matches the bracket you choose: a small focused review for a compact app, or a deep investigation for a larger, more complex system.",
-        "When it is done, you receive a findings report with prioritized risks and issues, technical recommendations, and a practical repair plan. The smallest bracket is a focused review — it is not a comprehensive audit of a large or complex application.",
+        "When it is done, you receive a findings report with prioritized risks and issues, technical recommendations, and a practical repair plan. The smallest bracket is a focused review, it is not a comprehensive audit of a large or complex application.",
       ],
     },
     process: {
@@ -215,7 +216,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
         },
         {
           q: "Will my app be production-ready at the lowest repair tier?",
-          a: "Not necessarily. Isolated fixes address specific issues. If the assessment shows broader problems, stabilization or productionization is the honest recommendation — this is decided from evidence, not upselling.",
+          a: "Not necessarily. Isolated fixes address specific issues. If the assessment shows broader problems, stabilization or productionization is the honest recommendation, this is decided from evidence, not upselling.",
         },
       ],
     },
@@ -231,7 +232,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
     hero: {
       title: "إنقاذ الشيفرة المبنية بالذكاء الاصطناعي (AI Code Rescue)",
       subtitle:
-        "تطبيقك المبني بالذكاء الاصطناعي واعد، لكن الأخطاء والسلوك غير المستقر ومخاوف الأمان أو الشيفرة المسيّدة تجعلك متردداً في إطلاقه. الخطوة الأولى تقييم تقني مدفوع يقدم تقريراً واضحاً بالنتائج وأولويات الإصلاح — ثم، إذا وافقت، تعاقد منفصل لإصلاح التطبيق وتجهيزه للإنتاج.",
+        "تطبيقك المبني بالذكاء الاصطناعي واعد، لكن الأخطاء والسلوك غير المستقر ومخاوف الأمان أو الشيفرة المسيّدة تجعلك متردداً في إطلاقه. الخطوة الأولى تقييم تقني مدفوع يقدم تقريراً واضحاً بالنتائج وأولويات الإصلاح, ثم، إذا وافقت، تعاقد منفصل لإصلاح التطبيق وتجهيزه للإنتاج.",
     },
     warningSigns: {
       heading: "علامات قد تلاحظها",
@@ -242,6 +243,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
         "كل تعديل بسيط يبدو أنه يكسر شيئاً آخر.",
         "لا أحد في فريقك يستطيع أن يشرح بوضوح كيف تترابط أجزاء الشيفرة.",
         "قلق مما سيحدث عندما يصل المستخدمون الحقيقيون.",
+        "إذا لم تبدأ البناء بعد لكنك تخطط للتطوير المكثف المدعوم بالذكاء الاصطناعي، فخدمة الإشراف على تطوير الذكاء الاصطناعي (AI Development Supervision) هي الأنسب؛ وإذا كنت تحتاج قيادة تقنية مستمرة، فراجع خدمة المدير التقني الجزئي (Fractional CTO).",
       ],
     },
     whatAddressed: {
@@ -263,10 +265,10 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
       ],
     },
     assessment: {
-      heading: "التقييم التقني — ماذا يشمل",
+      heading: "التقييم التقني, ماذا يشمل",
       paragraphs: [
         "يراجع التقييم شيفرتك وبنيتك التقنية وسلوكك الحالي. وعمق المراجعة يتوافق مع الفئة التي تختارها: مراجعة مركزة لتطبيق صغير، أو تحقيق عميق لنظام أكبر وأكثر تعقيداً.",
-        "عند الانتهاء، تستلم تقريراً بالنتائج يتضمن مخاطر ومشاكل مرتبة حسب الأولوية، وتوصيات تقنية، وخطة إصلاح عملية. الفئة الأصغر مراجعة مركزة — وليست تدقيقاً شاملًا لتطبيق كبير أو معقد.",
+        "عند الانتهاء، تستلم تقريراً بالنتائج يتضمن مخاطر ومشاكل مرتبة حسب الأولوية، وتوصيات تقنية، وخطة إصلاح عملية. الفئة الأصغر مراجعة مركزة, وليست تدقيقاً شاملًا لتطبيق كبير أو معقد.",
       ],
     },
     process: {
@@ -434,7 +436,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
         },
         {
           q: "هل سيكون تطبيقي جاهزاً للإنتاج مع فئة الإصلاح الأدنى؟",
-          a: "ليس بالضرورة. الإصلاحات المعزولة تعالج مشاكل محددة. إذا أظهر التقييم مشاكل أوسع، فإن التثبيت أو التجهيز للإنتاج هو التوصية الصادقة — ويُحدد ذلك بالأدلة لا بالتسويق.",
+          a: "ليس بالضرورة. الإصلاحات المعزولة تعالج مشاكل محددة. إذا أظهر التقييم مشاكل أوسع، فإن التثبيت أو التجهيز للإنتاج هو التوصية الصادقة, ويُحدد ذلك بالأدلة لا بالتسويق.",
         },
       ],
     },
@@ -450,7 +452,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
     hero: {
       title: "AI Code Rescue",
       subtitle:
-        "Aplikasi yang dibangun AI Anda menjanjikan, tetapi bug, perilaku tidak stabil, kekhawatiran keamanan, atau kode yang berantakan membuat Anda ragu untuk meluncurkannya. Langkah pertama: penilaian teknis berbayar dengan laporan temuan dan prioritas perbaikan yang jelas — lalu, jika Anda menyetujui, kontrak perbaikan dan kesiapan produksi yang terpisah.",
+        "Aplikasi yang dibangun AI Anda menjanjikan, tetapi bug, perilaku tidak stabil, kekhawatiran keamanan, atau kode yang berantakan membuat Anda ragu untuk meluncurkannya. Langkah pertama: penilaian teknis berbayar dengan laporan temuan dan prioritas perbaikan yang jelas, lalu, jika Anda menyetujui, kontrak perbaikan dan kesiapan produksi yang terpisah.",
     },
     warningSigns: {
       heading: "Tanda-tanda yang mungkin Anda kenali",
@@ -461,6 +463,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
         "Setiap perubahan kecil tampak merusak sesuatu yang lain.",
         "Tidak ada di tim Anda yang bisa menjelaskan bagaimana kode saling terhubung.",
         "Anda khawatir tentang apa yang terjadi saat pengguna nyata datang.",
+        "Jika Anda belum mulai membangun tetapi berencana melakukan pengembangan berbantuan AI secara intensif, layanan AI Development Supervision lebih sesuai; jika Anda butuh kepemimpinan teknis berkelanjutan, lihat layanan Fractional CTO.",
       ],
     },
     whatAddressed: {
@@ -482,10 +485,10 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
       ],
     },
     assessment: {
-      heading: "Penilaian teknis — apa yang dicakup",
+      heading: "Penilaian teknis: apa yang dicakup",
       paragraphs: [
         "Penilaian meninjau basis kode, arsitektur, dan perilaku Anda saat ini. Kedalaman tinjauan mengikuti bracket yang Anda pilih: tinjauan terfokus untuk aplikasi kecil, atau investigasi mendalam untuk sistem yang lebih besar dan kompleks.",
-        "Setelah selesai, Anda menerima laporan temuan berisi risiko dan masalah berprioritas, rekomendasi teknis, dan rencana perbaikan praktis. Bracket terkecil adalah tinjauan terfokus — bukan audit menyeluruh untuk aplikasi besar atau kompleks.",
+        "Setelah selesai, Anda menerima laporan temuan berisi risiko dan masalah berprioritas, rekomendasi teknis, dan rencana perbaikan praktis. Bracket terkecil adalah tinjauan terfokus, bukan audit menyeluruh untuk aplikasi besar atau kompleks.",
       ],
     },
     process: {
@@ -653,7 +656,7 @@ export const aiCodeRescueContent: L10n<ProjectContent> = {
         },
         {
           q: "Apakah aplikasi saya siap produksi di bracket perbaikan terendah?",
-          a: "Belum tentu. Perbaikan terisolasi menangani masalah spesifik. Jika penilaian menunjukkan masalah yang lebih luas, stabilisasi atau kesiapan produksi adalah rekomendasi yang jujur — keputusan ini berdasarkan bukti, bukan penjualan.",
+          a: "Belum tentu. Perbaikan terisolasi menangani masalah spesifik. Jika penilaian menunjukkan masalah yang lebih luas, stabilisasi atau kesiapan produksi adalah rekomendasi yang jujur, keputusan ini berdasarkan bukti, bukan penjualan.",
         },
       ],
     },

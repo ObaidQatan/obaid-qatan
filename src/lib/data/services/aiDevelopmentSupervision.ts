@@ -21,6 +21,7 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
         "You are shipping AI-generated features but are not sure they are safe and well built.",
         "You want an experienced engineer to review AI-generated code and architecture regularly.",
         "You need quality guidance for your developers as they adopt AI-assisted development.",
+        "If you have no in-house developers and AI is building the product on its own, the AI Code Rescue service handles quality and repair, and Fractional CTO covers ongoing technical leadership.",
       ],
     },
     problem: {
@@ -36,11 +37,11 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
       heading: "What to expect",
       paragraphs: [
         "Within the monthly hours we agree on, I review your AI-generated code and architecture, identify problems, give practical feedback, and guide your developers on how to use AI tools responsibly.",
-        "This is review and oversight at a defined capacity — not unlimited monitoring. You get a clear picture of what has been checked, what needs attention, and how your team can improve.",
+        "This is review and oversight at a defined capacity, not unlimited monitoring. You get a clear picture of what has been checked, what needs attention, and how your team can improve.",
       ],
     },
     responsibilities: {
-      heading: "What I take care of — and what stays with you",
+      heading: "What I take care of, and what stays with you",
       includedHeading: "Included",
       included: [
         "Review of agreed AI-generated code and architecture",
@@ -136,11 +137,11 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
         },
         {
           q: "How fast do you respond to questions?",
-          a: "Response expectations match your plan's hours. Higher plans include faster responses, but I am not instantly available around the clock — agreed response times are part of the proposal.",
+          a: "Response expectations match your plan's hours. Higher plans include faster responses, but I am not instantly available around the clock, agreed response times are part of the proposal.",
         },
         {
           q: "Does reviewed code mean guaranteed bug-free?",
-          a: "No honest review can promise that. I identify and explain issues within the reviewed scope, which sharply reduces risk, but ultimate responsibility for production code stays with your team — including code that was not part of the review.",
+          a: "No honest review can promise that. I identify and explain issues within the reviewed scope, which sharply reduces risk, but ultimate responsibility for production code stays with your team, including code that was not part of the review.",
         },
         {
           q: "How does payment work?",
@@ -173,6 +174,7 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
         "تطلق ميزات مولدة بالذكاء الاصطناعي لكنك غير متأكد من أنها آمنة ومبنية جيداً.",
         "تريد مهندساً خبيراً يراجع الشيفرة والمعمارية المولدة بالذكاء الاصطناعي بانتظام.",
         "تحتاج إلى توجيه جودي لمطوريك بينما يعتمدون التطوير المدعوم بالذكاء الاصطناعي.",
+        "إذا لم يكن لديك مطورون داخليون والذكاء الاصطناعي يبني المنتج وحده، فخدمة إنقاذ الشيفرة بالذكاء الاصطناعي (AI Code Rescue) تتولى الجودة والإصلاح، وخدمة المدير التقني الجزئي (Fractional CTO) تغطي القيادة التقنية المستمرة.",
       ],
     },
     problem: {
@@ -188,11 +190,11 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
       heading: "ماذا تتوقع",
       paragraphs: [
         "ضمن الساعات الشهرية التي نتفق عليها، أراجع شيفرتك ومعماريتك المولدة بالذكاء الاصطناعي، وأحدد المشاكل، وأقدم ملاحظات عملية، وأوجه مطوريك على استخدام أدوات الذكاء الاصطناعي بمسؤولية.",
-        "هذه مراجعة وإشراف بسعة محددة — وليست مراقبة غير محدودة. تحصل على صورة واضحة عمّا تم فحصه وما يحتاج انتباهاً وكيف يمكن لفريقك التحسن.",
+        "هذه مراجعة وإشراف بسعة محددة, وليست مراقبة غير محدودة. تحصل على صورة واضحة عمّا تم فحصه وما يحتاج انتباهاً وكيف يمكن لفريقك التحسن.",
       ],
     },
     responsibilities: {
-      heading: "ما أتولاه — وما يبقى معك",
+      heading: "ما أتولاه, وما يبقى معك",
       includedHeading: "ضمن النطاق",
       included: [
         "مراجعة الشيفرة والمعمارية المولدة بالذكاء الاصطناعي المتفق عليها",
@@ -288,11 +290,11 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
         },
         {
           q: "ما سرعة استجابتك للأسئلة؟",
-          a: "توقعات الاستجابة تتوافق مع ساعات خطتك. الخطط الأعلى تشمل استجابة أسرع، لكنني لست متاحاً فورياً على مدار الساعة — أزمنة الاستجابة المتفق عليها جزء من العرض.",
+          a: "توقعات الاستجابة تتوافق مع ساعات خطتك. الخطط الأعلى تشمل استجابة أسرع، لكنني لست متاحاً فورياً على مدار الساعة, أزمنة الاستجابة المتفق عليها جزء من العرض.",
         },
         {
           q: "هل تعني المراجعة شيفرة خالية من الأخطاء مضمونة؟",
-          a: "لا مراجعة صادقة يمكن أن تعد بذلك. أحدد المشاكل وأشرحها ضمن النطاق المراجع مما يقلل الخطورة كثيراً، لكن المسؤولية النهائية عن شيفرة الإنتاج تبقى مع فريقك — بما فيها الشيفرة التي لم تكن جزءاً من المراجعة.",
+          a: "لا مراجعة صادقة يمكن أن تعد بذلك. أحدد المشاكل وأشرحها ضمن النطاق المراجع مما يقلل الخطورة كثيراً، لكن المسؤولية النهائية عن شيفرة الإنتاج تبقى مع فريقك, بما فيها الشيفرة التي لم تكن جزءاً من المراجعة.",
         },
         {
           q: "كيف يتم الدفع؟",
@@ -325,6 +327,7 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
         "Anda merilis fitur hasil AI tetapi tidak yakin fitur itu aman dan dibangun dengan baik.",
         "Anda ingin engineer berpengalaman meninjau kode dan arsitektur hasil AI secara rutin.",
         "Anda butuh panduan kualitas bagi developer saat mereka mengadopsi pengembangan berbantuan AI.",
+        "Jika Anda tidak punya developer internal dan AI yang membangun produk sendirian, layanan AI Code Rescue menangani kualitas dan perbaikan, dan Fractional CTO mencakup kepemimpinan teknis berkelanjutan.",
       ],
     },
     problem: {
@@ -340,11 +343,11 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
       heading: "Apa yang bisa Anda harapkan",
       paragraphs: [
         "Dalam batas jam bulanan yang kita sepakati, saya meninjau kode dan arsitektur hasil AI Anda, mengidentifikasi masalah, memberikan masukan yang praktis, dan membimbing developer tentang cara menggunakan tools AI secara bertanggung jawab.",
-        "Ini adalah ulasan dan pengawasan dengan kapasitas yang jelas — bukan pemantauan tanpa batas. Anda mendapat gambaran jelas tentang apa yang sudah diperiksa, apa yang perlu perhatian, dan bagaimana tim Anda bisa membaik.",
+        "Ini adalah ulasan dan pengawasan dengan kapasitas yang jelas, bukan pemantauan tanpa batas. Anda mendapat gambaran jelas tentang apa yang sudah diperiksa, apa yang perlu perhatian, dan bagaimana tim Anda bisa membaik.",
       ],
     },
     responsibilities: {
-      heading: "Apa yang saya tangani — dan apa yang tetap menjadi tanggung jawab Anda",
+      heading: "Apa yang saya tangani, dan apa yang tetap menjadi tanggung jawab Anda",
       includedHeading: "Termasuk",
       included: [
         "Ulasan kode dan arsitektur hasil AI yang disepakati",
@@ -440,11 +443,11 @@ export const aiDevelopmentSupervisionContent: L10n<RetainerContent> = {
         },
         {
           q: "Seberapa cepat Anda merespons pertanyaan?",
-          a: "Ekspektasi respons mengikuti jam paket Anda. Paket lebih tinggi mencakup respons lebih cepat, tetapi saya tidak tersedia instan sepanjang waktu — waktu respons yang disepakati merupakan bagian dari proposal.",
+          a: "Ekspektasi respons mengikuti jam paket Anda. Paket lebih tinggi mencakup respons lebih cepat, tetapi saya tidak tersedia instan sepanjang waktu, waktu respons yang disepakati merupakan bagian dari proposal.",
         },
         {
           q: "Apakah kode yang ditinjau berarti dijamin bebas bug?",
-          a: "Tidak ada ulasan yang jujur bisa menjanjikan itu. Saya mengidentifikasi dan menjelaskan masalah dalam ruang lingkup yang ditinjau, yang sangat menurunkan risiko, tetapi tanggung jawab akhir atas kode produksi tetap di tim Anda — termasuk kode yang bukan bagian dari ulasan.",
+          a: "Tidak ada ulasan yang jujur bisa menjanjikan itu. Saya mengidentifikasi dan menjelaskan masalah dalam ruang lingkup yang ditinjau, yang sangat menurunkan risiko, tetapi tanggung jawab akhir atas kode produksi tetap di tim Anda, termasuk kode yang bukan bagian dari ulasan.",
         },
         {
           q: "Bagaimana sistem pembayarannya?",

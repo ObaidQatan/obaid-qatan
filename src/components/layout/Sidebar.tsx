@@ -33,13 +33,13 @@ const navItems = [
 ];
 
 const services = [
-  { id: "mco", icon: CloudCog, label: "managedCloudOperations" },
-  { id: "sam", icon: PencilRuler, label: "supportAndMaintenance" },
-  { id: "fractional-cto", icon: UserCog, label: "fractionalCto" },
-  { id: "ai-development-supervision", icon: ScanEye, label: "aiDevelopmentSupervision" },
   { id: "ai-code-rescue", icon: LifeBuoy, label: "aiCodeRescue" },
+  { id: "ai-development-supervision", icon: ScanEye, label: "aiDevelopmentSupervision" },
+  { id: "fractional-cto", icon: UserCog, label: "fractionalCto" },
   { id: "technical-co-founder", icon: Handshake, label: "technicalCoFounder" },
   { id: "legacy-software-modernization", icon: RefreshCw, label: "legacySoftwareModernization" },
+  { id: "mco", icon: CloudCog, label: "managedCloudOperations" },
+  { id: "sam", icon: PencilRuler, label: "supportAndMaintenance" },
 ];
 
 export function Sidebar({
@@ -85,7 +85,7 @@ export function Sidebar({
               OBAID QATAN
             </Link>
 
-            {/* Mobile brand toggle — replaces the OQ logo */}
+            {/* Mobile brand toggle - replaces the OQ logo */}
             <Button
               variant="ghost"
               size="sm"
