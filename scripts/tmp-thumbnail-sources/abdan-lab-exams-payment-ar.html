@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 2400px; height: 1500px; overflow: hidden; font-family: Arial, Helvetica, sans-serif; background: #f6faf9; color: #082425; direction: rtl; }
+  .sidebar { position: absolute; inset: 0 0 0 auto; width: 330px; background: #fff; border-left: 1px solid #e3ecea; padding: 34px 28px; }
+  .brand { display: flex; gap: 14px; align-items: center; margin-bottom: 58px; }
+  .logo { width: 48px; height: 48px; border: 3px solid #146361; border-radius: 9px; display: grid; place-items: center; color: #146361; font-weight: 800; }
+  .brand b { display: block; font-size: 28px; line-height: 1.05; color: #146361; }
+  .brand span { color: #146361; font-size: 24px; font-weight: 700; }
+  .nav { display: grid; gap: 12px; }
+  .nav div { height: 58px; display: flex; align-items: center; gap: 16px; padding: 0 18px; border-radius: 8px; color: #45605e; font-size: 22px; }
+  .nav .active { background: #146361; color: #fff; font-weight: 700; }
+  .user { position: absolute; right: 28px; left: 28px; bottom: 34px; }
+  .avatar { width: 54px; height: 54px; border-radius: 50%; background: #17211f; color: white; display: grid; place-items: center; font-size: 22px; font-weight: 800; margin-bottom: 10px; }
+  .user b { display: block; font-size: 21px; }
+  .user span { color: #6c7f7d; font-size: 15px; }
+  .plan { margin-top: 24px; padding-top: 18px; border-top: 1px solid #edf3f2; }
+  .plan small { display: block; color: #81918f; font-size: 14px; margin-bottom: 8px; }
+  .chip { display: inline-block; background: #dff4ee; color: #0b6b61; border-radius: 999px; padding: 6px 14px; font-weight: 800; font-size: 14px; }
+  .main { position: absolute; inset: 0 330px 0 0; padding: 42px 48px 42px 56px; }
+  .top { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #e4eeec; padding-bottom: 24px; margin-bottom: 28px; }
+  h1 { margin: 0; font-size: 42px; }
+  .sub { color: #607674; font-size: 20px; margin-top: 8px; }
+  .save { background: #146361; color: white; border: 0; border-radius: 7px; padding: 17px 28px; font-size: 20px; font-weight: 800; }
+  .grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 28px; align-items: start; }
+  .card { background: white; border: 1px solid #e2edeb; border-radius: 12px; padding: 28px; box-shadow: 0 10px 28px rgba(20,99,97,.06); }
+  h2 { margin: 0 0 22px; font-size: 27px; }
+  .meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 28px; }
+  .meta div { background: #f8fbfa; border: 1px solid #e4efed; border-radius: 10px; padding: 18px; }
+  small { display: block; color: #7a8d8b; font-size: 14px; margin-bottom: 8px; }
+  .meta b { font-size: 21px; }
+  .pay-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
+  .pay { border: 2px solid #dbe8e6; border-radius: 10px; padding: 16px; color: #536a68; font-size: 19px; }
+  .pay.selected { border-color: #146361; color: #082425; background: #f2fbfa; font-weight: 800; }
+  .platform { border: 1px solid #cfe4e1; background: #fbfffe; border-radius: 10px; padding: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .platform button { border: 2px solid #146361; background: #146361; color: #fff; border-radius: 8px; padding: 17px; font-size: 19px; font-weight: 800; }
+  .platform button.secondary { background: #fff; color: #146361; }
+  .samples { display: grid; gap: 16px; }
+  .sample { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; border: 1px solid #e1eeeb; background: #fff; border-radius: 10px; padding: 18px; }
+  .sample b { display: block; font-size: 21px; margin-bottom: 5px; }
+  .sample span { color: #6d807e; font-size: 16px; }
+  .status { background: #fff7df; color: #8a6200; padding: 7px 12px; border-radius: 999px; font-weight: 800; font-size: 13px; }
+</style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="logo">A</div><div><span>نظام أبدان</span><b>للمختبرات</b></div></div>
+    <div class="nav"><div>لوحة التحكم</div><div>طلب فحص جديد</div><div>معالجة العينات</div><div class="active">طلبات الفحص</div><div>مراجعة النتائج</div><div>الفريق</div><div>الاشتراك</div><div>الإعدادات</div><div>برنامج الوسيط</div><div>تبديل المختبر</div></div>
+    <div class="user"><div class="avatar">O</div><b>عمر إبراهيم</b><span>المالك</span><div class="plan"><small>خطة الاشتراك</small><b>Basic</b> <span class="chip">Active</span></div></div>
+  </aside>
+  <main class="main">
+    <div class="top"><div><h1>تفاصيل طلب الفحص</h1><div class="sub">راجع بيانات الطلب والعينات والدفع قبل المعالجة.</div></div><button class="save">حفظ الطلب</button></div>
+    <div class="grid">
+      <section class="card">
+        <h2>ملخص الطلب</h2>
+        <div class="meta"><div><small>رقم الطلب</small><b>EXAM-2026-0090</b></div><div><small>العميل</small><b>فهد العتيبي</b></div><div><small>الحيوان</small><b>حصان</b></div><div><small>الحالة</small><b>قيد التنفيذ</b></div></div>
+        <h2>طريقة الدفع</h2>
+        <div class="pay-options"><div class="pay">نقدي</div><div class="pay selected">بوابة الدفع</div><div class="pay">آجل</div></div>
+        <div class="platform"><button>الدفع عبر المنصة</button><button class="secondary">إرسال رابط الدفع</button><button class="secondary">فحص حالة البوابة</button><button class="secondary">طباعة الفاتورة</button></div>
+      </section>
+      <section class="card">
+        <h2>العينات (3)</h2>
+        <div class="samples"><div class="sample"><div><b>SMP-2026-021</b><span>دم · تعداد دم كامل · حصان</span></div><span class="status">مستلمة</span></div><div class="sample"><div><b>SMP-2026-022</b><span>مصل · كيمياء حيوية · حصان</span></div><span class="status">مستلمة</span></div><div class="sample"><div><b>SMP-2026-023</b><span>EDTA · هرمونات · حصان</span></div><span class="status">مستلمة</span></div></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

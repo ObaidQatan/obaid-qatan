@@ -1,0 +1,80 @@
+{
+  "jobs": [
+    {
+      "source": "public/portfolio/meja-os/en/tables.png",
+      "output": "public/portfolio/meja-os/en/cover.webp"
+    },
+    {
+      "source": "public/portfolio/meja-os/ar/tables.png",
+      "output": "public/portfolio/meja-os/ar/cover.webp"
+    },
+    {
+      "source": "public/portfolio/propterra/en/calendar.png",
+      "output": "public/portfolio/propterra/en/cover.webp"
+    },
+    {
+      "source": "public/portfolio/propterra/ar/calendar.png",
+      "output": "public/portfolio/propterra/ar/cover.webp"
+    },
+    {
+      "source": "scripts/tmp-thumbnail-sources/propterra-booking-search-map.png",
+      "output": "public/portfolio/propterra-booking/en/cover.webp"
+    },
+    {
+      "source": "scripts/tmp-thumbnail-sources/propterra-booking-search-map-ar.png",
+      "output": "public/portfolio/propterra-booking/ar/cover.webp"
+    },
+    {
+      "source": "C:/Users/ogate/Downloads/propterra shots/app/propterra app thumbnail generated [EN].jpeg",
+      "output": "public/portfolio/propterra-mobile/en/cover.webp"
+    },
+    {
+      "source": "C:/Users/ogate/Downloads/propterra shots/app/propterra app thumbnail generated.jpeg",
+      "output": "public/portfolio/propterra-mobile/ar/cover.webp"
+    },
+    {
+      "source": "C:/Users/ogate/Downloads/Screenshot 2026-12-15 013136.png",
+      "output": "public/portfolio/civil-lab/en/cover.webp"
+    },
+    {
+      "source": "public/portfolio/kodeksia/en/analyze-results.png",
+      "output": "public/portfolio/kodeksia/en/cover.webp"
+    },
+    {
+      "source": "public/portfolio/liquid-glass-library/cover.png",
+      "output": "public/portfolio/liquid-glass-library/cover.webp"
+    },
+    {
+      "source": "public/portfolio/verde-cafe/en/hero.png",
+      "output": "public/portfolio/verde-cafe/en/cover.webp"
+    },
+    {
+      "source": "scripts/tmp-thumbnail-sources/abdan-lab-exams-payment.png",
+      "output": "public/portfolio/abdan-lab-system/en/cover.webp"
+    },
+    {
+      "source": "scripts/tmp-thumbnail-sources/abdan-lab-exams-payment-ar.png",
+      "output": "public/portfolio/abdan-lab-system/ar/cover.webp"
+    },
+    {
+      "source": "public/portfolio/abdan-mediator/en/overview.png",
+      "output": "public/portfolio/abdan-mediator/en/cover.webp"
+    },
+    {
+      "source": "public/portfolio/indhaj/ar/dashboard.png",
+      "output": "public/portfolio/indhaj/ar/cover.webp"
+    },
+    {
+      "source": "C:/Users/ogate/Downloads/moshar shots/moshaar thumbnail [EN].jpeg",
+      "output": "public/portfolio/moshaar/en/cover.webp"
+    },
+    {
+      "source": "C:/Users/ogate/Downloads/moshar shots/moshaar thumbnail.png",
+      "output": "public/portfolio/moshaar/ar/cover.webp"
+    },
+    {
+      "source": "C:/Users/ogate/Downloads/moshar shots/app/moshaar app thumbnail [EN].jpeg",
+      "output": "public/portfolio/moshaar-app/en/cover.webp"
+    }
+  ]
+}
