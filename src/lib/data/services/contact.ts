@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = "917899359479";
+export const WHATSAPP_NUMBER = "628989993214";
 export const CONTACT_EMAIL = "ogaten27@gmail.com";
 
 type Locale = "en" | "ar" | "id";
