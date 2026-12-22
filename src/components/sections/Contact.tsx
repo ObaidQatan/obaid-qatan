@@ -25,7 +25,7 @@ export function Contact() {
   const { brand } = useBrand();
   const [copied, setCopied] = useState(false);
   const email = CONTACT_EMAIL;
-  const whatsapp = "+91 7899359479";
+  const whatsapp = "+62 8989993214";
 
   const copyEmail = () => {
     navigator.clipboard.writeText(email);
