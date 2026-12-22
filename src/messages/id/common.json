@@ -102,5 +102,7 @@
   "upwork": "Upwork",
   "externalLinks": "Link Luar",
   "premiumMode": "Mode premium",
-  "legacyMode": "Mode lawas"
+  "legacyMode": "Mode lawas",
+  "showPricesIdr": "Tampilkan harga dalam Rupiah",
+  "showPricesUsd": "Tampilkan harga dalam Dolar AS"
 }

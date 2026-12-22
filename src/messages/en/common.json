@@ -103,5 +103,7 @@
   "upwork": "Upwork",
   "externalLinks": "External Links",
   "premiumMode": "Premium mode",
-  "legacyMode": "Legacy mode"
+  "legacyMode": "Legacy mode",
+  "showPricesIdr": "Show prices in IDR instead",
+  "showPricesUsd": "Show prices in USD instead"
 }

@@ -103,5 +103,7 @@
   "upwork": "منصة Upwork",
   "externalLinks": "روابط خارجية",
   "premiumMode": "الوضع المميز",
-  "legacyMode": "الوضع الكلاسيكي"
+  "legacyMode": "الوضع الكلاسيكي",
+  "showPricesIdr": "اعرض الأسعار بالروبية",
+  "showPricesUsd": "اعرض الأسعار بالدولار"
 }

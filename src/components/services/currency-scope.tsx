@@ -4,7 +4,7 @@ import React, { useEffect, useRef } from "react";
 import { useCurrency } from "./currency-provider";
 
 const PRICE_RE =
-  /\$\s?(\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?)(?:\s*[\u2013\u2014-]\s*\$?\s?(\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?))?(\s*\+)?/g;
+  /\$\s?(\d{1,3}(?:[.,]\d{3})*(?:[.,]\d{1,2})?)(?:\s*[\u2013\u2014-]\s*\$?\s?(\d{1,3}(?:[.,]\d{3})*(?:[.,]\d{1,2})?))?(\s*\+)?/g;
 
 const AR_PRICE_RE =
   /(\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?)\s+دولارًا?/g;
@@ -23,18 +23,26 @@ function formatIdr(n: number): string {
   }).format(n);
 }
 
+// Handles both "$1,800.50" (US format) and "$1.070,40" (Indonesian format).
+function parseAmount(s: string): number {
+  const lastComma = s.lastIndexOf(",");
+  const lastDot = s.lastIndexOf(".");
+  if (lastComma > lastDot) {
+    return Number(s.replace(/\./g, "").replace(",", "."));
+  }
+  return Number(s.replace(/,/g, ""));
+}
+
 function convertText(value: string, rate: number): string {
   return value
     .replace(PRICE_RE, (match, a: string, b?: string, plus?: string) => {
-      const first = formatIdr(Number(a.replace(/,/g, "")) * rate);
+      const first = formatIdr(parseAmount(a) * rate);
       if (b) {
-        return `${first}\u2013${formatIdr(Number(b.replace(/,/g, "")) * rate)}${plus ?? ""}`;
+        return `${first}\u2013${formatIdr(parseAmount(b) * rate)}${plus ?? ""}`;
       }
       return `${first}${plus ?? ""}`;
     })
-    .replace(AR_PRICE_RE, (match, a: string) =>
-      formatIdr(Number(a.replace(/,/g, "")) * rate)
-    );
+    .replace(AR_PRICE_RE, (match, a: string) => formatIdr(parseAmount(a) * rate));
 }
 
 function walk(root: HTMLElement, visit: (node: Text) => void) {
@@ -72,7 +80,8 @@ export function CurrencyScope({
     const root = rootRef.current;
     if (!root) return;
 
-    if (currency === "IDR" && rate) {
+    const applyIdr = () => {
+      if (!rate) return;
       walk(root, (node) => {
         const el = node as TextNodeWithOriginal;
         if (typeof el.__currencyOriginal !== "string") {
@@ -81,7 +90,9 @@ export function CurrencyScope({
         const next = convertText(el.__currencyOriginal, rate);
         if (next !== node.nodeValue) node.nodeValue = next;
       });
-    } else {
+    };
+
+    const restoreUsd = () => {
       walk(root, (node) => {
         const el = node as TextNodeWithOriginal;
         if (typeof el.__currencyOriginal === "string") {
@@ -89,7 +100,28 @@ export function CurrencyScope({
           delete el.__currencyOriginal;
         }
       });
+    };
+
+    if (currency === "IDR" && rate) {
+      applyIdr();
+      // React re-renders (e.g. brand toggle) recreate text nodes with the
+      // original USD strings; observe and re-apply IDR conversion on changes.
+      let applying = false;
+      const observer = new MutationObserver(() => {
+        if (applying) return;
+        applying = true;
+        applyIdr();
+        applying = false;
+      });
+      observer.observe(root, {
+        subtree: true,
+        childList: true,
+        characterData: true,
+        characterDataOldValue: false,
+      });
+      return () => observer.disconnect();
     }
+    restoreUsd();
   }, [currency, rate]);
 
   return (
