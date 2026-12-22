@@ -135,8 +135,8 @@ export function Projects() {
                 />
                 {isPinned(project) && (
                   <div className="absolute top-3 start-3 z-10">
-                    <Badge className="gap-1 bg-primary text-primary-foreground border-primary/20 opacity-80">
-                      <Pin className="w-3 h-3" />
+                    <Badge className="gap-1 bg-primary text-primary-foreground border-primary/20 opacity-80 max-sm:px-1.5 max-sm:py-0 max-sm:text-[10px] max-sm:gap-0.5">
+                      <Pin className="w-3 h-3 max-sm:w-2 max-sm:h-2" />
                       {t("pinned")}
                     </Badge>
                   </div>
