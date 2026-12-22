@@ -24,10 +24,9 @@ export const PROJECT_CATEGORIES: Record<string, ProjectCategory[]> = {
   "abdan-mediator": ["desktop"],
   moshaar: ["desktop", "ai"],
   propterra: ["dashboard", "ai"],
-  "propterra-booking": ["dashboard"],
+  "propterra-booking": ["ai"],
   "meja-os": ["dashboard"],
-  "abdan-lab-system": ["dashboard"],
-  kodeksia: ["dashboard"],
+  "abdan-lab-system": ["dashboard", "ai"],
+  kodeksia: ["dashboard", "ai"],
   glarewave: ["dashboard"],
-  indhaj: ["dashboard"],
 };
