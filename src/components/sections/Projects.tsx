@@ -12,7 +12,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
-import { ExternalLink, Github, ZoomIn } from "lucide-react";
+import { ExternalLink, Github, Pin, ZoomIn } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { PhotoProvider, PhotoView } from "react-photo-view";
 import "react-photo-view/dist/react-photo-view.css";
@@ -22,17 +22,32 @@ import { CursorTrigger } from "../animate-ui/primitives/animate/cursor";
 import { cn } from "@/lib/utils";
 import { ProjectVideo } from "./ProjectVideo";
 import type { PortfolioItem, PortfolioLocale } from "@/types";
+import {
+  PINNED_PROJECT_IDS,
+  PROJECT_CATEGORIES,
+  type ProjectCategory,
+} from "@/lib/constants";
+
+const PROJECT_FILTERS: ProjectCategory[] = [
+  "mobile",
+  "dashboard",
+  "ai",
+  "desktop",
+];
 
 function getProjectThumbnail(project: PortfolioItem, locale: string) {
   return (
     project.thumbnailsByLocale?.[locale as PortfolioLocale] ??
+    project.thumbnailsByLocale?.en ??
     project.thumbnailUrl
   );
 }
 
 function getProjectImages(project: PortfolioItem, locale: string) {
   return (
-    project.imagesByLocale?.[locale as PortfolioLocale] ?? project.imagesUrls
+    project.imagesByLocale?.[locale as PortfolioLocale] ??
+    project.imagesByLocale?.en ??
+    project.imagesUrls
   );
 }
 
@@ -42,6 +57,28 @@ export function Projects() {
   const [selectedProject, setSelectedProject] = useState<
     (typeof portfolio)[0] | null
   >(null);
+  const [activeFilter, setActiveFilter] = useState<ProjectCategory | null>(
+    null,
+  );
+
+  const isPinned = (project: PortfolioItem) =>
+    PINNED_PROJECT_IDS.includes(project.id);
+
+  const visibleProjects = portfolio
+    .filter(
+      (project) =>
+        !activeFilter ||
+        (PROJECT_CATEGORIES[project.id] ?? []).includes(activeFilter),
+    )
+    .sort((a, b) => {
+      const aIndex = PINNED_PROJECT_IDS.indexOf(a.id);
+      const bIndex = PINNED_PROJECT_IDS.indexOf(b.id);
+      if (aIndex === -1 && bIndex === -1) return 0;
+      if (aIndex === -1) return 1;
+      if (bIndex === -1) return -1;
+      return aIndex - bIndex;
+    });
+
   const activeImages = selectedProject
     ? getProjectImages(selectedProject, locale)
     : [];
@@ -54,10 +91,31 @@ export function Projects() {
             {startCase(t("portfolio")) || "Featured Projects"}
           </h2>
           <div className="h-1 w-20 bg-primary rounded-full" />
+          <div className="flex flex-wrap gap-2 pt-2">
+            <Button
+              variant={activeFilter === null ? "default" : "outline"}
+              size="sm"
+              onClick={() => setActiveFilter(null)}
+            >
+              {t("all")}
+            </Button>
+            {PROJECT_FILTERS.map((filter) => (
+              <Button
+                key={filter}
+                variant={activeFilter === filter ? "default" : "outline"}
+                size="sm"
+                onClick={() =>
+                  setActiveFilter(activeFilter === filter ? null : filter)
+                }
+              >
+                {t(filter)}
+              </Button>
+            ))}
+          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
-          {portfolio.map((project, index) => (
+          {visibleProjects.map((project, index) => (
             <CursorTrigger key={project.id} asChild type="pointer">
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -75,6 +133,14 @@ export function Projects() {
                   decoding="async"
                   className="object-cover transition-transform duration-500 group-hover:scale-[1.04] w-full h-full absolute inset-0"
                 />
+                {isPinned(project) && (
+                  <div className="absolute top-3 start-3 z-10">
+                    <Badge className="gap-1 bg-primary text-primary-foreground border-primary/20">
+                      <Pin className="w-3 h-3" />
+                      {t("pinned")}
+                    </Badge>
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center p-6 text-center">
                   <h3 className="text-white font-bold text-lg mb-2">
                     {truncate(t(project.title), { length: 60 })}
@@ -113,6 +179,12 @@ export function Projects() {
                     {t(selectedProject.title)}
                   </DialogTitle>
                   <div className="flex flex-wrap gap-2 mt-4">
+                    {isPinned(selectedProject) && (
+                      <Badge className="gap-1 bg-primary text-primary-foreground border-primary/20">
+                        <Pin className="w-3 h-3" />
+                        {t("pinned")}
+                      </Badge>
+                    )}
                     {selectedProject.tags.map((tag: { name: string }) => (
                       <Badge
                         key={tag.name}
