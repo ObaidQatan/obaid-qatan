@@ -20,7 +20,7 @@ export function PageWrapper({ children }: { children: React.ReactNode }) {
         <div
           className={cn(
             "transition-all duration-300 min-h-screen",
-            sidebarOpen && "ps-16 lg:ps-64",
+            sidebarOpen && "ps-[76px] lg:ps-64",
           )}
         >
           {children}
