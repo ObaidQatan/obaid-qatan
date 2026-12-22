@@ -20,6 +20,21 @@ import PointerEffectGuard from "../ui/pointer-effect-guard";
 import { startCase, truncate } from "lodash";
 import { CursorTrigger } from "../animate-ui/primitives/animate/cursor";
 import { cn } from "@/lib/utils";
+import { ProjectVideo } from "./ProjectVideo";
+import type { PortfolioItem, PortfolioLocale } from "@/types";
+
+function getProjectThumbnail(project: PortfolioItem, locale: string) {
+  return (
+    project.thumbnailsByLocale?.[locale as PortfolioLocale] ??
+    project.thumbnailUrl
+  );
+}
+
+function getProjectImages(project: PortfolioItem, locale: string) {
+  return (
+    project.imagesByLocale?.[locale as PortfolioLocale] ?? project.imagesUrls
+  );
+}
 
 export function Projects() {
   const t = useTranslations("portfolio");
@@ -27,6 +42,9 @@ export function Projects() {
   const [selectedProject, setSelectedProject] = useState<
     (typeof portfolio)[0] | null
   >(null);
+  const activeImages = selectedProject
+    ? getProjectImages(selectedProject, locale)
+    : [];
 
   return (
     <section id="projects" className="py-24 px-6 lg:px-12 bg-card/30">
@@ -45,15 +63,17 @@ export function Projects() {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
+                transition={{ duration: 0.5, delay: Math.min(index * 0.08, 0.5) }}
                 className="group relative aspect-video rounded-2xl overflow-hidden border border-border bg-card cursor-pointer"
                 onClick={() => setSelectedProject(project)}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={project.thumbnailUrl}
+                  src={getProjectThumbnail(project, locale)}
                   alt={t(project.title)}
-                  className="object-cover transition-transform duration-500 group-hover:scale-110 w-full h-full absolute inset-0"
+                  loading="lazy"
+                  decoding="async"
+                  className="object-cover transition-transform duration-500 group-hover:scale-[1.04] w-full h-full absolute inset-0"
                 />
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center p-6 text-center">
                   <h3 className="text-white font-bold text-lg mb-2">
@@ -72,7 +92,12 @@ export function Projects() {
       </div>
 
       {!!selectedProject && (
-        <Dialog open>
+        <Dialog
+          open
+          onOpenChange={(open) => {
+            if (!open) setSelectedProject(null);
+          }}
+        >
           <DialogContent
             className="w-[min(90vw,896px)] sm:max-w-[unset] max-h-[90vh] overflow-y-auto"
             showCloseButton={false}
@@ -101,14 +126,27 @@ export function Projects() {
                 </DialogHeader>
 
                 <div className="space-y-6 mt-6 max-sm:overflow-x-hidden">
-                  <div className="relative aspect-video rounded-xl overflow-hidden border shadow-lg">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={selectedProject.thumbnailUrl}
-                      alt={selectedProject.title}
-                      className="object-cover absolute inset-0 w-full h-full"
+                  {selectedProject.videoUrl ? (
+                    <ProjectVideo
+                      key={`${selectedProject.id}-${locale}`}
+                      videoUrl={selectedProject.videoUrl}
+                      posterUrl={getProjectThumbnail(selectedProject, locale)}
+                      title={t(selectedProject.title)}
+                      playLabel={t("watch demo")}
+                      pauseLabel={t("pause video")}
+                      muteLabel={t("mute video")}
+                      unmuteLabel={t("unmute video")}
                     />
-                  </div>
+                  ) : (
+                    <div className="relative aspect-video rounded-xl overflow-hidden border shadow-lg">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={getProjectThumbnail(selectedProject, locale)}
+                        alt={t(selectedProject.title)}
+                        className="object-cover absolute inset-0 w-full h-full"
+                      />
+                    </div>
+                  )}
 
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div className="md:col-span-2 space-y-4">
@@ -181,30 +219,31 @@ export function Projects() {
                     </div>
                   </div>
 
-                  {selectedProject.imagesUrls.length > 0 && (
+                  {activeImages.length > 0 && (
                     <div className="space-y-4 pt-4">
                       <h4 className="font-bold text-lg">{t("gallery")}</h4>
                       <PhotoProvider
                         overlayRender={() => <PointerEffectGuard />}
                       >
-                        <div className="flex flex-wrap gap-4 max-sm:max-w-full max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:py-2">
-                          {selectedProject.imagesUrls.map(
-                            (url: string, i: number) => (
-                              <PhotoView key={i} src={url}>
-                                <Button
-                                  className="relative aspect-square rounded-lg overflow-hidden border size-24"
-                                  aria-label="screenshot"
-                                >
-                                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                                  <img
-                                    src={url}
-                                    alt="Screenshot"
-                                    className="object-cover hover:scale-110 transition-transform w-full h-full absolute inset-0"
-                                  />
-                                </Button>
-                              </PhotoView>
-                            ),
-                          )}
+                        <div className="flex flex-wrap items-start gap-4 max-sm:max-w-full max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:py-2">
+                          {activeImages.map((url: string, i: number) => (
+                            <PhotoView key={url} src={url}>
+                              <Button
+                                variant="outline"
+                                className="h-28 w-auto shrink-0 overflow-hidden rounded-lg border p-0 transition-transform hover:scale-[1.03]"
+                                aria-label={`${t(selectedProject.title)} - ${i + 1}`}
+                              >
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img
+                                  src={url}
+                                  alt={`${t(selectedProject.title)} ${i + 1}`}
+                                  loading="lazy"
+                                  decoding="async"
+                                  className="h-full w-auto max-w-none object-cover"
+                                />
+                              </Button>
+                            </PhotoView>
+                          ))}
                         </div>
                       </PhotoProvider>
                     </div>

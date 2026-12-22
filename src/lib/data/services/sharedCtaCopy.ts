@@ -2,7 +2,7 @@ type Locale = "en" | "ar" | "id";
 
 export const sharedSmallPrint: Record<"en" | "ar" | "id", string> = {
   en: "In this meeting, we'll discuss your goals, current situation, key requirements, and whether the service is a good fit. You'll then receive a proposed scope, estimated timeline, and final price. If you decide to proceed, work begins after the proposal is approved, the agreement is confirmed, and the required initial payment is received.",
-  ar: "في هذي المكالمة نتكلم عن أهدافك، وضعك الحين، اللي تحتاجه بالضبط، وهل الخدمة تناسبك ولا لا. بعدها توصلك الخطة المقترحة، والمدة التقريبية، والسعر النهائي. إذا عجبك الوضع وقررت تكمل، نبدأ الشغل بعد ما توافق على العرض ونأكد الاتفاق ونوصل الدفعة الأولى.",
+  ar: "في هذي المكالمة نتكلم عن أهدافك، وضعك الحين، اللي تحتاجه بالضبط، وهل الخدمة تناسبك ولا لا. بعدها توصلك الخطة المقترحة، والمدة التقريبية، والسعر النهائي. إذا عجبك الوضع وقررت تكمل، نبدأ الشغل بعد ما توافق على العرض ونأكد الاتفاق وتوصل الدفعة الأولى.",
   id: "Dalam pertemuan ini, kami akan membahas tujuan Anda, situasi saat ini, persyaratan utama, dan apakah layanan ini cocok untuk Anda. Setelah itu Anda akan menerima ruang lingkup yang diusulkan, perkiraan jadwal, dan harga akhir. Jika Anda memutuskan untuk melanjutkan, pekerjaan dimulai setelah proposal disetujui, perjanjian dikonfirmasi, dan pembayaran awal yang disepakati diterima.",
 };
 
