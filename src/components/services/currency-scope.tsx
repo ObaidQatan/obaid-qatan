@@ -24,13 +24,47 @@ function formatIdr(n: number): string {
 }
 
 // Handles both "$1,800.50" (US format) and "$1.070,40" (Indonesian format).
+// A separator followed by exactly 3 digits is a thousands separator;
+// one followed by 1-2 digits is a decimal separator.
 function parseAmount(s: string): number {
   const lastComma = s.lastIndexOf(",");
   const lastDot = s.lastIndexOf(".");
-  if (lastComma > lastDot) {
-    return Number(s.replace(/\./g, "").replace(",", "."));
+  const digitsAfter = (idx: number) => {
+    if (idx < 0) return -1;
+    let n = 0;
+    while (idx + 1 + n < s.length && /\d/.test(s[idx + 1 + n])) n++;
+    return n;
+  };
+
+  let thousandsSep = "";
+  let decimalSep = "";
+  if (lastComma >= 0 && lastDot >= 0) {
+    // Both present: the rightmost separator with 3 digits after it is thousands.
+    if (digitsAfter(lastDot) === 3 && digitsAfter(lastComma) !== 3) {
+      thousandsSep = ".";
+      decimalSep = ",";
+    } else if (digitsAfter(lastComma) === 3 && digitsAfter(lastDot) !== 3) {
+      thousandsSep = ",";
+      decimalSep = ".";
+    } else {
+      // Ambiguous (e.g. "1,234.567"): prefer dot as decimal (US format).
+      thousandsSep = ",";
+      decimalSep = ".";
+    }
+  } else if (digitsAfter(lastComma) === 1 || digitsAfter(lastComma) === 2) {
+    decimalSep = ",";
+    thousandsSep = ".";
+  } else {
+    thousandsSep = ",";
+    decimalSep = ".";
   }
-  return Number(s.replace(/,/g, ""));
+
+  let out = "";
+  for (const ch of s) {
+    if (ch === thousandsSep) continue;
+    out += ch === decimalSep ? "." : ch;
+  }
+  return Number(out);
 }
 
 function convertText(value: string, rate: number): string {
