@@ -1,0 +1,5 @@
+strictDepBuilds: false
+onlyBuiltDependencies:
+  - "@parcel/watcher"
+  - "@swc/core"
+  - sharp
