@@ -1,4 +1,6 @@
 import { BrandMarkdown } from "./BrandMarkdown";
+import { CurrencyScope } from "@/components/services/currency-scope";
+import { CurrencyToggle } from "@/components/services/currency-toggle";
 
 const content: Record<"en" | "ar" | "id", string> = {
   en: `
@@ -187,7 +189,12 @@ export default async function SupportAndMaintenanceContent({
 }) {
   return (
     <article className="markdown-content">
-      <BrandMarkdown content={content[locale]} />
+      <div className="flex justify-end not-prose">
+        <CurrencyToggle />
+      </div>
+      <CurrencyScope>
+        <BrandMarkdown content={content[locale]} />
+      </CurrencyScope>
     </article>
   );
 }

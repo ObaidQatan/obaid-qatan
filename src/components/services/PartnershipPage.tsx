@@ -5,6 +5,8 @@ import { Check, Minus } from "lucide-react";
 
 import type { PartnershipContent } from "@/lib/data/services/types";
 import { FaqItem, LinkedText, ServiceCta } from "@/components/services";
+import { CurrencyScope } from "@/components/services/currency-scope";
+import { CurrencyToggle } from "@/components/services/currency-toggle";
 import { CursorProvider } from "@/components/animate-ui/components/animate/cursor";
 import { cn } from "@/lib/utils";
 
@@ -151,6 +153,10 @@ export function PartnershipPage({
 
         {/* Pricing */}
         <Section title={content.pricing.heading}>
+          <div className="flex justify-end">
+            <CurrencyToggle />
+          </div>
+          <CurrencyScope>
           <p className="text-sm sm:text-base text-muted-foreground">
             {content.pricing.intro}
           </p>
@@ -176,6 +182,7 @@ export function PartnershipPage({
           <p className="text-xs sm:text-sm text-muted-foreground">
             {content.pricing.note}
           </p>
+          </CurrencyScope>
           <ServiceCta cta={content.cta} locale={locale} />
         </Section>
 

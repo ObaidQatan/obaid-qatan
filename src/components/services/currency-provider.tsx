@@ -51,7 +51,16 @@ async function loadRate(): Promise<number> {
     // ignore malformed cache
   }
   try {
-    const res = await fetch("https://open.er-api.com/v6/latest/USD");
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 5000);
+    let res: Response;
+    try {
+      res = await fetch("https://open.er-api.com/v6/latest/USD", {
+        signal: controller.signal,
+      });
+    } finally {
+      clearTimeout(timer);
+    }
     if (!res.ok) throw new Error("rate fetch failed");
     const data = (await res.json()) as { rates?: { IDR?: number } };
     const rate = data.rates?.IDR;

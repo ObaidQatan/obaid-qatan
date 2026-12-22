@@ -4,7 +4,10 @@ import React, { useEffect, useRef } from "react";
 import { useCurrency } from "./currency-provider";
 
 const PRICE_RE =
-  /\$\s?(\d{1,3}(?:,\d{3})+|\d+)(?:\s*[\u2013\u2014-]\s*\$?\s?(\d{1,3}(?:,\d{3})+|\d+))?(\s*\+)?/g;
+  /\$\s?(\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?)(?:\s*[\u2013\u2014-]\s*\$?\s?(\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?))?(\s*\+)?/g;
+
+const AR_PRICE_RE =
+  /(\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?)\s+دولارًا?/g;
 
 const ORIGINAL_KEY = "__currencyOriginal";
 
@@ -21,13 +24,17 @@ function formatIdr(n: number): string {
 }
 
 function convertText(value: string, rate: number): string {
-  return value.replace(PRICE_RE, (match, a: string, b?: string, plus?: string) => {
-    const first = formatIdr(Number(a.replace(/,/g, "")) * rate);
-    if (b) {
-      return `${first}\u2013${formatIdr(Number(b.replace(/,/g, "")) * rate)}${plus ?? ""}`;
-    }
-    return `${first}${plus ?? ""}`;
-  });
+  return value
+    .replace(PRICE_RE, (match, a: string, b?: string, plus?: string) => {
+      const first = formatIdr(Number(a.replace(/,/g, "")) * rate);
+      if (b) {
+        return `${first}\u2013${formatIdr(Number(b.replace(/,/g, "")) * rate)}${plus ?? ""}`;
+      }
+      return `${first}${plus ?? ""}`;
+    })
+    .replace(AR_PRICE_RE, (match, a: string) =>
+      formatIdr(Number(a.replace(/,/g, "")) * rate)
+    );
 }
 
 function walk(root: HTMLElement, visit: (node: Text) => void) {
