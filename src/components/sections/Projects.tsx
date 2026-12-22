@@ -135,7 +135,7 @@ export function Projects() {
                 />
                 {isPinned(project) && (
                   <div className="absolute top-3 start-3 z-10">
-                    <Badge className="gap-1 bg-primary text-primary-foreground border-primary/20">
+                    <Badge className="gap-1 bg-primary text-primary-foreground border-primary/20 opacity-80">
                       <Pin className="w-3 h-3" />
                       {t("pinned")}
                     </Badge>
@@ -180,7 +180,7 @@ export function Projects() {
                   </DialogTitle>
                   <div className="flex flex-wrap gap-2 mt-4">
                     {isPinned(selectedProject) && (
-                      <Badge className="gap-1 bg-primary text-primary-foreground border-primary/20">
+                      <Badge className="gap-1 bg-primary text-primary-foreground border-primary/20 opacity-80">
                         <Pin className="w-3 h-3" />
                         {t("pinned")}
                       </Badge>
