@@ -13,7 +13,7 @@ export const PINNED_PROJECT_IDS: string[] = [
   "abdan-mediator",
   "liquid-glass-library",
   "verde-cafe",
-  "1",
+  "2",
 ];
 
 export type ProjectCategory = "mobile" | "dashboard" | "ai" | "desktop";
